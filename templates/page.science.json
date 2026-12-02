@@ -217,7 +217,7 @@
       "type": "spacer",
       "name": "Spacer",
       "settings": {
-        "spacer_height": 120,
+        "spacer_height": 100,
         "custom_class": ""
       }
     },
@@ -259,64 +259,75 @@
       "type": "spacer",
       "name": "Spacer",
       "settings": {
-        "spacer_height": 120,
+        "spacer_height": 100,
         "custom_class": ""
       }
     },
-    "gently-unfold": {
-      "type": "gently-unfolding",
+    "scroll_timeline_Fzw3zG": {
+      "type": "scroll-timeline",
       "blocks": {
-        "card_1": {
-          "type": "card",
+        "item_Lj6B63": {
+          "type": "item",
           "settings": {
-            "image": "shopify://shop_images/1a8d976d2a04f4ca91c80f07eafed4b9fb071027_1.png",
-            "week": "Week 1–2",
-            "text": "Nutrients supported by global research for absorption and efficacy."
+            "label": "Week 1–2",
+            "heading": "A little more clarity, a little more energy",
+            "content": "<p>Your body begins absorbing key nutrients. Vitamin D and B12 start supporting mood, focus, and everyday vitality. If B12 was low, some women notice energy and focus first.</p>",
+            "image": "shopify://shop_images/Rectangle_3468701_bcbdcb62-a609-4d14-ad21-b9a273a3dddd.png"
           }
         },
-        "card_2": {
-          "type": "card",
+        "item_apgcNw": {
+          "type": "item",
           "settings": {
-            "image": "shopify://shop_images/deddc5d6816f40dc041a9a9b35cc723848308528.jpg",
-            "week": "Week 3–4",
-            "text": "Cellular renewal begins as key bioavailable compounds reach full saturation."
+            "label": "Week 3–6",
+            "heading": "Your rhythm begins to soften",
+            "content": "<p>Sleep feels deeper, PMS feels calmer, and cycles feel more balanced as iron and magnesium levels stabilise.</p>",
+            "image": "shopify://shop_images/Rectangle_3468700.png"
           }
         },
-        "card_3": {
-          "type": "card",
+        "item_Y43RQA": {
+          "type": "item",
           "settings": {
-            "image": "shopify://shop_images/63164f39dc38861d7b227014adaed204aaf76873_1.png",
-            "week": "Week 5–6",
-            "text": "Visible radiance emerges. Collagen pathways strengthen from within."
+            "label": "Week 8-12",
+            "heading": "Your foundation strengthens",
+            "content": "<p>Bone-supporting nutrients like D3 and K2 begin working at a structural level, while hormonal patterns feel more steady. Skin and mood changes are commonly reported in this window.</p>",
+            "image": "shopify://shop_images/Rectangle_3468699.png"
           }
         },
-        "card_4": {
-          "type": "card",
+        "item_zPNJF4": {
+          "type": "item",
           "settings": {
-            "image": "shopify://shop_images/Rectangle_3468538_1.png",
-            "week": "Week 7–8",
-            "text": "The full ritual effect: sustained glow, resilient skin, calm energy."
+            "label": "Week 12+",
+            "heading": "A steadier version of yourself",
+            "content": "<p>Consistency brings deeper benefits across energy, cycles, mood, sleep, and long-term resilience.</p>",
+            "image": "shopify://shop_images/Rectangle_3468698.png"
           }
         }
       },
       "block_order": [
-        "card_1",
-        "card_2",
-        "card_3",
-        "card_4"
+        "item_Lj6B63",
+        "item_apgcNw",
+        "item_Y43RQA",
+        "item_zPNJF4"
       ],
+      "name": "Scroll Timeline",
       "settings": {
-        "heading": "The Journey, Gently Unfolding",
-        "subheading": "",
-        "cta_text": "See Clinical Evidence",
-        "cta_link": "#"
+        "heading": "The journey, gently unfolding",
+        "subheading": "Results depend on where you're starting from. <br> For example, someone already replete in iron won't feel what someone deficient will.",
+        "sticky_media": true,
+        "sticky_top": 120,
+        "active_color": "#151515",
+        "inactive_color": "#b5b5b5",
+        "pill_active_bg": "#151515",
+        "pill_active_text": "#ffffff",
+        "line_color": "#151515",
+        "track_color": "#d4d4d4"
       }
     },
     "spacer_4kVnbX": {
       "type": "spacer",
       "name": "Spacer",
       "settings": {
-        "spacer_height": 120,
+        "spacer_height": 100,
         "custom_class": ""
       }
     },
@@ -649,7 +660,7 @@
     "spacer4",
     "how-the-ritual",
     "spacer_FkprCV",
-    "gently-unfold",
+    "scroll_timeline_Fzw3zG",
     "spacer_4kVnbX",
     "every-orbe-capsule",
     "spacer_MbHR4n",
