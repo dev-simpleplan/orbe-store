@@ -337,29 +337,29 @@
         "point_xVEGBh": {
           "type": "point",
           "settings": {
-            "title": "INGREDIENTS ARE VERIFIED AT SOURCE.",
+            "title": "Ingredients are verified at source",
             "description": "Each nutrient is checked for identity, purity, and quality before it ever enters a formula."
           }
         },
         "point_zHQhbP": {
           "type": "point",
           "settings": {
-            "title": "INGREDIENTS ARE VERIFIED AT SOURCE.",
-            "description": "Each nutrient is checked for identity, purity, and quality before it ever enters a formula."
+            "title": "Active forms are chosen and tested for absorption",
+            "description": "Ingredients like Ferrochel®, Quatrefolic®, MenaQ7®, and Vitashine™ are used because they are clinically studied for better bioavailability and tolerance."
           }
         },
         "point_DQX9AN": {
           "type": "point",
           "settings": {
-            "title": "INGREDIENTS ARE VERIFIED AT SOURCE.",
-            "description": "Each nutrient is checked for identity, purity, and quality before it ever enters a formula."
+            "title": "Stability is tested for real conditions",
+            "description": "Capsules are evaluated to maintain effectiveness across shelf life, including heat and humidity — especially important in tropical climates."
           }
         },
         "point_TY3Lpn": {
           "type": "point",
           "settings": {
-            "title": "INGREDIENTS ARE VERIFIED AT SOURCE.",
-            "description": "Each nutrient is checked for identity, purity, and quality before it ever enters a formula."
+            "title": "Dosages follow established safety standards",
+            "description": "All nutrient levels align with recommended daily allowances and are designed for daily, long-term use, not short-term stimulation."
           }
         }
       },
