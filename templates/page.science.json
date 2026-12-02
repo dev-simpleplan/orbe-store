@@ -501,39 +501,66 @@
         "custom_class": ""
       }
     },
-    "behind-every-choice": {
-      "type": "behind-every-choice",
+    "testimonial_sec_7FWJti": {
+      "type": "testimonial-sec",
       "blocks": {
-        "slide_aYkmJM": {
-          "type": "slide",
+        "video_UUzNBH": {
+          "type": "video",
           "settings": {
-            "rating": 5,
-            "author_image": "shopify://shop_images/Ellipse_172_b955aa5c-ea40-4d5a-b986-8536b847b752.png",
-            "quote": "“ORBÉ didn’t change my routine — it changed how I feel about it. Everything feels clearer, calmer, and easier to stay consistent with.”",
-            "author": "Millie bonnie, CEO"
+            "video": "shopify://files/videos/Testimonial 2 Vertical.mp4"
           }
         },
-        "slide_JDGV9x": {
-          "type": "slide",
+        "text_block_YCraj9": {
+          "type": "text_block",
           "settings": {
+            "author_image": "shopify://shop_images/5c846ee5649e7f9f3375b48aba4eae710d177b67_1.jpg",
+            "author_name": "Priyanshi",
             "rating": 5,
-            "author_image": "shopify://shop_images/Ellipse_172_b955aa5c-ea40-4d5a-b986-8536b847b752.png",
-            "quote": "“ORBÉ didn’t change my routine — it changed how I feel about it. Everything feels clearer, calmer, and easier to stay consistent with.”",
-            "author": "Millie bonnie, CEO"
+            "review": "I didn't start taking Orbé expecting a huge change. I just wanted to feel a little more energetic and awake throughout the day. A few weeks in and I realised I wasn't crashing by mid-afternoon anymore. I am waking up feeling a lot more refreshed."
+          }
+        },
+        "video_acTxtP": {
+          "type": "video",
+          "settings": {
+            "video": "shopify://files/videos/Testimonial 3.mp4"
+          }
+        },
+        "text_block_Wi9ezY": {
+          "type": "text_block",
+          "settings": {
+            "author_image": "shopify://shop_images/a9603290a96516e0196bdb17904f2cf4dd8bd56a.png",
+            "author_name": "Mahima",
+            "rating": 5,
+            "review": "I started taking Orbé to support my overall health, but what I noticed most was how much more consistent I felt. My energy was steadier, my sleep improved, and I wasn't constantly feeling run down."
+          }
+        },
+        "video_wMa9DC": {
+          "type": "video",
+          "settings": {
+            "video": "shopify://files/videos/Testimonial 1 Vertical.mp4"
+          }
+        },
+        "text_block_txwnTF": {
+          "type": "text_block",
+          "settings": {
+            "author_image": "shopify://shop_images/b8eef1266f870e6229405da462092df88b3228c6.jpg",
+            "author_name": "Neha",
+            "rating": 4,
+            "review": "I've tried so many supplements over the years, but Orbé is the first one that made me feel confident about what I am taking. The transparency, the quality of the ingredients, and the thought behind the product really stood out to me."
           }
         }
       },
       "block_order": [
-        "slide_aYkmJM",
-        "slide_JDGV9x"
+        "video_UUzNBH",
+        "text_block_YCraj9",
+        "video_acTxtP",
+        "text_block_Wi9ezY",
+        "video_wMa9DC",
+        "text_block_txwnTF"
       ],
+      "name": "Testimonial Slider",
       "settings": {
-        "heading": "Expertise Behind Every Choice",
-        "text": "Guided by those who bring wisdom, depth, and evidence to our pursuit of clarity.",
-        "ticker_image_1": "shopify://shop_images/Frame2.svg",
-        "ticker_image_2": "shopify://shop_images/Frame1.svg",
-        "ticker_image_3": "shopify://shop_images/Frame4.svg",
-        "ticker_image_4": "shopify://shop_images/Frame3.svg"
+        "heading": "Made For Her. Loved By Her."
       }
     },
     "spacer7": {
@@ -583,7 +610,7 @@
     "spacer5",
     "progress-for-us",
     "spacer6",
-    "behind-every-choice",
+    "testimonial_sec_7FWJti",
     "spacer7",
     "science-contact-sec"
   ]
