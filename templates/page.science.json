@@ -46,7 +46,7 @@
       "type": "we-believe-science",
       "settings": {
         "heading": "We believe science should support you, not overwhelm you.",
-        "text": "At Orbe, our approach begins with evidence, not trends. We focus on long-term support, gentle consistency, and clarity over excess. Every product is designed to work with the body, not force it."
+        "text": "At Orbe, our approach begins with evidence, not trends. We focus on long-term support, gentle consistency, and clarity over excess. Every product is designed to work with the body, not force it.\nScience, for us, is about asking better questions and making simpler, smarter choices."
       }
     },
     "your-body-asking": {
@@ -55,12 +55,12 @@
         "heading": "What Your Body’s Asking For",
         "text": "Between busy routines, changing food quality, and absorption challenges, essential nutrients don’t always reach the body in the way they should.",
         "image_alt": "Orbe pill box",
-        "item_1_heading": "Insufficient Vitamin D",
-        "item_1_text": "Over 40% may have insufficient vitamin D",
-        "item_2_heading": "Low Magnesium & Zinc",
-        "item_2_text": "Magnesium and zinc intake often falls below daily need",
-        "item_3_heading": "Low B12 and Folate",
-        "item_3_text": "B12 and folate gaps are common, especially with modern diets"
+        "item_1_heading": "Up to 1 in 2 women",
+        "item_1_text": "are low in iron at some point in their lives",
+        "item_2_heading": "Over 40%",
+        "item_2_text": "may have insufficient vitamin D",
+        "item_3_heading": "B12 and folate gaps",
+        "item_3_text": "are common, especially with modern diets"
       }
     },
     "we-kept-things": {
@@ -70,7 +70,7 @@
         "heading_right": "Things Simple",
         "video": "shopify://files/videos/Abstract Swirling Red Black Paint Video.mov",
         "video_url": "",
-        "description": "Orbe was created to support these everyday gaps, gently and intentionally. We focus on the essential nutrients women are most often missing, chosen in forms the body can absorb more easily. Each formula is balanced for daily, long-term use, not short-term fixes."
+        "description": "Orbe was created to support these everyday gaps, gently and intentionally.\nWe focus on the essential nutrients women are most often missing, chosen in forms the body can absorb more easily. Each formula is balanced for daily, long-term use, not short-term fixes.\nOur pill-in-pill design helps deliver nutrients the way they work best: without interference, without excess."
       }
     },
     "spacer1": {
@@ -186,14 +186,14 @@
           "type": "step",
           "settings": {
             "image": "shopify://shop_images/Rectangle_3468606.png",
-            "text": "Once taken, nutrients are released in stages, based on how the body absorbs them best."
+            "text": "Oil-based nutrients absorb first, supporting mood, mental clarity, and foundational functions."
           }
         },
         "step_arMBYL": {
           "type": "step",
           "settings": {
             "image": "shopify://shop_images/Rectangle_3468607.png",
-            "text": "Once taken, nutrients are released in stages, based on how the body absorbs them best."
+            "text": "Minerals and vitamins follow, helping replenish energy stores, support hormonal balance, sleep, and long-term strength."
           }
         }
       },
