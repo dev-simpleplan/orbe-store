@@ -455,45 +455,45 @@
     "built-on-what": {
       "type": "built-on-what",
       "blocks": {
-        "item_xgicEQ": {
-          "type": "item",
-          "settings": {
-            "title": "Clinically Studied Forms",
-            "text": "Nutrients supported by global research for absorption and efficacy."
-          }
-        },
         "item_Ymq3wT": {
           "type": "item",
           "settings": {
             "title": "Research-Led Ingredients",
-            "text": "Nutrients supported by global research for absorption and efficacy."
+            "text": "Every nutrient in Orbe is supported by existing clinical research showing its role in energy metabolism, mood regulation, bone health, hormonal balance, and nutrient absorption."
+          }
+        },
+        "item_xgicEQ": {
+          "type": "item",
+          "settings": {
+            "title": "Clinically Studied Forms",
+            "text": "We use researched, branded ingredients such as Ferrochel®, Quatrefolic®, MenaQ7®, and Vitashine™, chosen because studies show they are better absorbed, more stable, and easier to tolerate."
           }
         },
         "item_Hwabk9": {
           "type": "item",
           "settings": {
             "title": "Evidence-Based Dosing",
-            "text": "Nutrients supported by global research for absorption and efficacy."
+            "text": "Dosage levels are set within established clinical and safety guidelines, designed for daily, long-term use rather than short-term stimulation."
           }
         },
         "item_nrK78w": {
           "type": "item",
           "settings": {
             "title": "Absorption Matters",
-            "text": "Nutrients supported by global research for absorption and efficacy."
+            "text": "Clinical literature shows that nutrient form and delivery influence how well the body uses what it receives, which is why Orbe prioritises bioavailability and thoughtful capsule design."
           }
         },
         "item_QwGHJR": {
           "type": "item",
           "settings": {
-            "title": "Absorption Matters",
-            "text": "Nutrients supported by global research for absorption and efficacy."
+            "title": "Long-Term Support",
+            "text": "The benefits Orbe supports, such as steadier energy, improved nutrient status, hormonal balance, and bone health, are outcomes that science shows develop gradually with consistency, not overnight."
           }
         }
       },
       "block_order": [
-        "item_xgicEQ",
         "item_Ymq3wT",
+        "item_xgicEQ",
         "item_Hwabk9",
         "item_nrK78w",
         "item_QwGHJR"
@@ -501,7 +501,7 @@
       "name": "Built on What",
       "settings": {
         "heading": "Built On What Science Already Understands",
-        "text": "Clinical evidence is not a headline for us. It's the foundation.",
+        "text": "Clinical evidence is not a headline for us. It’s the foundation.",
         "image": "shopify://shop_images/48390357ffaf3a349bc282006be183add6184631.png"
       }
     },
