@@ -456,10 +456,10 @@
     "progress-for-us": {
       "type": "progress-for-us",
       "blocks": {
-        "pointer_gf8r9k": {
+        "pointer_tY4ydj": {
           "type": "pointer",
           "settings": {
-            "text": "We review formulations regularly to ensure they remain relevant, effective, and safe."
+            "text": "We monitor new clinical research to understand how nutrients work, interact, and absorb over time."
           }
         },
         "pointer_RgVQWn": {
@@ -468,10 +468,10 @@
             "text": "Feedback from experts and the Orbe community helps guide future improvements and innovations."
           }
         },
-        "pointer_tY4ydj": {
+        "pointer_gf8r9k": {
           "type": "pointer",
           "settings": {
-            "text": "We monitor new clinical research to understand how nutrients work, interact, and absorb over time."
+            "text": "We review formulations regularly to ensure they remain relevant, effective, and safe."
           }
         },
         "pointer_L8zicP": {
@@ -482,9 +482,9 @@
         }
       },
       "block_order": [
-        "pointer_gf8r9k",
-        "pointer_RgVQWn",
         "pointer_tY4ydj",
+        "pointer_RgVQWn",
+        "pointer_gf8r9k",
         "pointer_L8zicP"
       ],
       "settings": {
@@ -549,7 +549,7 @@
       "name": "Scienct Contact Section",
       "settings": {
         "heading": "A Space For Your Question",
-        "subtext": "Subtitle that supports the title. orem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vulputate libero et velit.",
+        "subtext": "Whether you’re curious about ingredients, absorption, or how Orbe fits into your routine, we’re here to help.",
         "qod_label": "Question Of The Day",
         "qod_question": "Why Isn't Food Alone Always Enough?",
         "qod_desc": "Whether you're curious about ingredients, absorption, or how Orbe fits into your routine, we're here to help.",
