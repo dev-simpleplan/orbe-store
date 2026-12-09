@@ -1,0 +1,365 @@
+{%- assign il_id = 'ingredients-library-' | append: section.id -%}
+
+<section class="ingredients-library" id="{{ il_id }}">
+  <div class="container">
+    <div class="ingredients-library__head">
+      <div data-il-head="list">
+        {% if section.settings.heading != blank %}
+          <h2 class="ingredients-library__title">{{ section.settings.heading }}</h2>
+        {% endif %}
+        {% if section.settings.text != blank %}
+          <p class="ingredients-library__intro">{{ section.settings.text }}</p>
+        {% endif %}
+      </div>
+      <div data-il-head="map" hidden>
+        {% if section.settings.map_heading != blank %}
+          <h2 class="ingredients-library__title">{{ section.settings.map_heading }}</h2>
+        {% endif %}
+      </div>
+
+      <div class="ingredients-library__tabs" role="tablist">
+        <button type="button" role="tab" class="ingredients-library__tab is-active" aria-selected="true" data-il-tab="list">{{ section.settings.list_label }}</button>
+        <button type="button" role="tab" class="ingredients-library__tab" aria-selected="false" data-il-tab="map">{{ section.settings.map_label }}</button>
+      </div>
+    </div>
+
+    <div class="ingredients-library__grid" data-il-view="list">
+      {%- for block in section.blocks -%}
+        <div class="ingredients-library__card" {{ block.shopify_attributes }}>
+          <div class="ingredients-library__media">
+            {% if block.settings.image != blank %}
+              {{ block.settings.image | image_url: width: 900 | image_tag: loading: 'lazy', alt: block.settings.name }}
+            {% else %}
+              {{ 'image' | placeholder_svg_tag: 'placeholder-svg' }}
+            {% endif %}
+          </div>
+          <div class="ingredients-library__body">
+            <h3 class="ingredients-library__name">{{ block.settings.name }}</h3>
+            {% if block.settings.details != blank %}
+              <p class="ingredients-library__details">{{ block.settings.details | newline_to_br }}</p>
+            {% endif %}
+
+            {% if block.settings.benefit_1 != blank or block.settings.benefit_2 != blank or block.settings.benefit_3 != blank %}
+              <p class="ingredients-library__label">{{ section.settings.benefits_label }}</p>
+              <ul class="ingredients-library__benefits">
+                {% if block.settings.benefit_1 != blank %}<li>{{ block.settings.benefit_1 }}</li>{% endif %}
+                {% if block.settings.benefit_2 != blank %}<li>{{ block.settings.benefit_2 }}</li>{% endif %}
+                {% if block.settings.benefit_3 != blank %}<li>{{ block.settings.benefit_3 }}</li>{% endif %}
+              </ul>
+            {% endif %}
+
+            <div class="ingredients-library__foot">
+              <button type="button" class="ingredients-library__more" data-il-open="{{ block.id }}">{{ section.settings.more_label }}</button>
+              {% if block.settings.capsule != blank %}
+                <span class="ingredients-library__capsule">{% if block.settings.capsule == 'inner' %}Inner Capsule{% else %}Outer Capsule{% endif %}</span>
+              {% endif %}
+            </div>
+          </div>
+        </div>
+      {%- endfor -%}
+    </div>
+
+    <div class="ingredients-library__map-view" data-il-view="map" hidden>
+      {% if section.settings.map_image != blank %}
+        <div class="ingredients-library__map">
+          {{ section.settings.map_image | image_url: width: 2400 | image_tag: loading: 'lazy', alt: section.settings.map_heading }}
+          {%- assign il_pin = 0 -%}
+          {%- for block in section.blocks -%}
+            {%- if block.settings.show_on_map -%}
+              {%- assign il_pin = il_pin | plus: 1 -%}
+              <button
+                type="button"
+                class="ingredients-library__pin"
+                style="left: {{ block.settings.map_x }}%; top: {{ block.settings.map_y }}%;"
+                data-il-open="{{ block.id }}"
+                aria-label="{{ block.settings.name | escape }}{% if block.settings.location != blank %}, {{ block.settings.location | escape }}{% endif %}"
+                title="{{ block.settings.name | escape }}"
+              >{{ il_pin }}</button>
+            {%- endif -%}
+          {%- endfor -%}
+        </div>
+      {% else %}
+        <p class="ingredients-library__intro">Upload a world map image in the section settings to show the locations.</p>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="ingredients-drawer" id="{{ il_id }}-drawer" aria-hidden="true">
+    <div class="ingredients-drawer__overlay" data-il-close></div>
+    <div class="ingredients-drawer__panel" role="dialog" aria-modal="true" data-lenis-prevent>
+      <button type="button" class="ingredients-drawer__close" data-il-close aria-label="Close">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true"><path d="M2 2l20 20M22 2L2 22"/></svg>
+      </button>
+
+      {%- for block in section.blocks -%}
+        <div class="ingredients-drawer__item" data-il-item="{{ block.id }}" hidden>
+          {% if block.settings.image != blank %}
+            <div class="ingredients-drawer__media">
+              {{ block.settings.image | image_url: width: 1200 | image_tag: loading: 'lazy', alt: block.settings.name }}
+            </div>
+          {% endif %}
+          <h3 class="ingredients-drawer__name">{{ block.settings.name }}</h3>
+          {% if block.settings.details != blank %}
+            <p class="ingredients-drawer__details">{{ block.settings.details | newline_to_br }}</p>
+          {% endif %}
+
+          <div class="ingredients-drawer__info">
+            <ul class="ingredients-drawer__facts">
+              {% if block.settings.source != blank %}
+                <li><span>Source</span>{{ block.settings.source }}</li>
+              {% endif %}
+              {% if block.settings.supplier != blank %}
+                <li><span>Supplier</span>{{ block.settings.supplier }}</li>
+              {% endif %}
+              {% if block.settings.location != blank %}
+                <li><span>{{ section.settings.location_label }}</span>{{ block.settings.location }}</li>
+              {% endif %}
+            </ul>
+
+            {% if block.settings.benefit_1 != blank or block.settings.benefit_2 != blank or block.settings.benefit_3 != blank %}
+              <div>
+                <p class="ingredients-library__label">{{ section.settings.benefits_label }}</p>
+                <ul class="ingredients-library__benefits">
+                  {% if block.settings.benefit_1 != blank %}<li>{{ block.settings.benefit_1 }}</li>{% endif %}
+                  {% if block.settings.benefit_2 != blank %}<li>{{ block.settings.benefit_2 }}</li>{% endif %}
+                  {% if block.settings.benefit_3 != blank %}<li>{{ block.settings.benefit_3 }}</li>{% endif %}
+                </ul>
+              </div>
+            {% endif %}
+          </div>
+        </div>
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+
+<script>
+  (function () {
+    var section = document.getElementById('{{ il_id }}');
+    var drawer = document.getElementById('{{ il_id }}-drawer');
+    if (!section || !drawer) return;
+
+    // Move the drawer to <body> so it sits above the header
+    document.querySelectorAll('body > #{{ il_id }}-drawer').forEach(function (old) { old.remove(); });
+    document.body.appendChild(drawer);
+
+    var lastTrigger = null;
+
+    section.querySelectorAll('[data-il-tab]').forEach(function (tab) {
+      tab.addEventListener('click', function () {
+        var view = tab.dataset.ilTab;
+        section.querySelectorAll('[data-il-tab]').forEach(function (t) {
+          t.classList.toggle('is-active', t === tab);
+          t.setAttribute('aria-selected', t === tab);
+        });
+        section.querySelectorAll('[data-il-view]').forEach(function (v) { v.hidden = v.dataset.ilView !== view; });
+        section.querySelectorAll('[data-il-head]').forEach(function (h) { h.hidden = h.dataset.ilHead !== view; });
+      });
+    });
+
+    function open(id, trigger) {
+      drawer.querySelectorAll('[data-il-item]').forEach(function (item) { item.hidden = item.dataset.ilItem !== id; });
+      lastTrigger = trigger;
+      drawer.querySelector('.ingredients-drawer__panel').scrollTop = 0;
+      drawer.classList.add('is-open');
+      drawer.setAttribute('aria-hidden', 'false');
+      document.documentElement.style.overflow = 'hidden';
+      if (window.lenis) window.lenis.stop();
+      setTimeout(function () { drawer.querySelector('.ingredients-drawer__close').focus(); }, 50);
+    }
+
+    function close() {
+      drawer.classList.remove('is-open');
+      drawer.setAttribute('aria-hidden', 'true');
+      document.documentElement.style.overflow = '';
+      if (window.lenis) window.lenis.start();
+      if (lastTrigger) lastTrigger.focus({ preventScroll: true });
+    }
+
+    section.addEventListener('click', function (e) {
+      var trigger = e.target.closest('[data-il-open]');
+      if (trigger) open(trigger.dataset.ilOpen, trigger);
+    });
+    drawer.addEventListener('click', function (e) {
+      if (e.target.closest('[data-il-close]')) close();
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && drawer.classList.contains('is-open')) close();
+    });
+  })();
+</script>
+
+{% schema %}
+{
+  "name": "Ingredients Library",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Ingredients With Intention"
+    },
+    {
+      "type": "textarea",
+      "id": "text",
+      "label": "Paragraph",
+      "default": "At ORBÉ, every ingredient is chosen for a clear purpose — how it works, how it absorbs, and how it supports your body over time. No excess, no guesswork — just thoughtful, science-guided formulation."
+    },
+    {
+      "type": "text",
+      "id": "list_label",
+      "label": "List tab label",
+      "default": "List View"
+    },
+    {
+      "type": "text",
+      "id": "map_label",
+      "label": "Map tab label",
+      "default": "Map View"
+    },
+    {
+      "type": "text",
+      "id": "map_heading",
+      "label": "Heading on map view",
+      "default": "Every Ingredient Plays A Role."
+    },
+    {
+      "type": "image_picker",
+      "id": "map_image",
+      "label": "World map image"
+    },
+    {
+      "type": "text",
+      "id": "benefits_label",
+      "label": "Benefits label",
+      "default": "Benefits"
+    },
+    {
+      "type": "text",
+      "id": "more_label",
+      "label": "Learn more label",
+      "default": "Learn More"
+    },
+    {
+      "type": "text",
+      "id": "location_label",
+      "label": "Location label in sidebar",
+      "default": "Final location of manufacturing"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "ingredient",
+      "name": "Ingredient",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        },
+        {
+          "type": "text",
+          "id": "name",
+          "label": "Name",
+          "default": "Ashwagandha"
+        },
+        {
+          "type": "textarea",
+          "id": "details",
+          "label": "Short details"
+        },
+        {
+          "type": "text",
+          "id": "benefit_1",
+          "label": "Benefit 1"
+        },
+        {
+          "type": "text",
+          "id": "benefit_2",
+          "label": "Benefit 2"
+        },
+        {
+          "type": "text",
+          "id": "benefit_3",
+          "label": "Benefit 3"
+        },
+        {
+          "type": "select",
+          "id": "capsule",
+          "label": "Capsule",
+          "options": [
+            {
+              "value": "outer",
+              "label": "Outer capsule"
+            },
+            {
+              "value": "inner",
+              "label": "Inner capsule"
+            }
+          ],
+          "default": "outer"
+        },
+        {
+          "type": "header",
+          "content": "Sidebar details"
+        },
+        {
+          "type": "text",
+          "id": "source",
+          "label": "Source"
+        },
+        {
+          "type": "text",
+          "id": "supplier",
+          "label": "Supplier"
+        },
+        {
+          "type": "text",
+          "id": "location",
+          "label": "Location"
+        },
+        {
+          "type": "header",
+          "content": "Map point"
+        },
+        {
+          "type": "checkbox",
+          "id": "show_on_map",
+          "label": "Show on map",
+          "default": true
+        },
+        {
+          "type": "range",
+          "id": "map_x",
+          "label": "Position from left",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "unit": "%",
+          "default": 50
+        },
+        {
+          "type": "range",
+          "id": "map_y",
+          "label": "Position from top",
+          "min": 0,
+          "max": 100,
+          "step": 1,
+          "unit": "%",
+          "default": 50
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Ingredients Library",
+      "blocks": [
+        {
+          "type": "ingredient"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

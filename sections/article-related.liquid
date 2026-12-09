@@ -1,9 +1,10 @@
+{%- assign ar_blog = blogs['articles'] -%}
 {%- assign ar_max = section.settings.count -%}
 {%- assign ar_picked = ',' -%}
 {%- assign ar_n = 0 -%}
 
 {%- comment -%} Pass 1: articles sharing a tag with the current one {%- endcomment -%}
-{%- for a in blog.articles limit: 50 -%}
+{%- for a in ar_blog.articles limit: 50 -%}
   {%- if a.id != article.id and ar_n < ar_max -%}
     {%- assign shared = false -%}
     {%- for t in a.tags -%}
@@ -17,7 +18,7 @@
 {%- endfor -%}
 
 {%- comment -%} Pass 2: fill with the latest others {%- endcomment -%}
-{%- for a in blog.articles limit: 50 -%}
+{%- for a in ar_blog.articles limit: 50 -%}
   {%- assign ar_key = ',' | append: a.id | append: ',' -%}
   {%- unless ar_picked contains ar_key -%}
     {%- if a.id != article.id and ar_n < ar_max -%}
@@ -36,7 +37,7 @@
 
     <div class="article-related__grid">
       {%- assign ar_pos = 0 -%}
-      {%- for a in blog.articles limit: 50 -%}
+      {%- for a in ar_blog.articles limit: 50 -%}
         {%- assign ar_key = ',' | append: a.id | append: ',' -%}
         {%- if ar_picked contains ar_key and ar_pos < ar_max -%}
           {%- assign ar_pos = ar_pos | plus: 1 -%}

@@ -637,6 +637,87 @@
         "cta_text": "View All FAQs",
         "cta_link": "shopify://pages/faqs"
       }
+    },
+    "ingredients-library": {
+      "type": "ingredients-library",
+      "blocks": {
+        "ingredient-1": {
+          "type": "ingredient",
+          "settings": {
+            "name": "Ashwagandha",
+            "details": "Folate (as Quatrefolic® 6S-5-Methyltetrahydrofolate [Glucosamine Salt]) — 220.00 mcg",
+            "benefit_1": "Supports Normal Cortisol Levels*",
+            "benefit_2": "Supports Reduced Stress*",
+            "capsule": "outer",
+            "show_on_map": true,
+            "map_x": 69,
+            "map_y": 52,
+            "source": "Ashwagandha Root & Leaf",
+            "supplier": "NutriScience Innovations, LLC",
+            "location": "Kerala, India"
+          }
+        },
+        "ingredient-2": {
+          "type": "ingredient",
+          "settings": {
+            "name": "Biotin",
+            "details": "Folate (as Quatrefolic® 6S-5-Methyltetrahydrofolate [Glucosamine Salt]) — 220.00 mcg",
+            "benefit_1": "Supports Normal Cortisol Levels*",
+            "benefit_2": "Supports Reduced Stress*",
+            "capsule": "inner",
+            "show_on_map": true,
+            "map_x": 61,
+            "map_y": 51
+          }
+        },
+        "ingredient-3": {
+          "type": "ingredient",
+          "settings": {
+            "name": "Calcium HBM",
+            "details": "Folate (as Quatrefolic® 6S-5-Methyltetrahydrofolate [Glucosamine Salt]) — 220.00 mcg",
+            "benefit_1": "Supports Normal Cortisol Levels*",
+            "benefit_2": "Supports Reduced Stress*",
+            "capsule": "outer",
+            "show_on_map": true,
+            "map_x": 42,
+            "map_y": 22
+          }
+        },
+        "ingredient-4": {
+          "type": "ingredient",
+          "settings": {
+            "name": "Myo-inositol",
+            "details": "Folate (as Quatrefolic® 6S-5-Methyltetrahydrofolate [Glucosamine Salt]) — 220.00 mcg",
+            "benefit_1": "Supports Normal Cortisol Levels*",
+            "benefit_2": "Supports Reduced Stress*",
+            "capsule": "outer",
+            "show_on_map": true,
+            "map_x": 24,
+            "map_y": 51
+          }
+        },
+        "ingredient-5": {
+          "type": "ingredient",
+          "settings": {
+            "name": "Cocoa",
+            "details": "Folate (as Quatrefolic® 6S-5-Methyltetrahydrofolate [Glucosamine Salt]) — 220.00 mcg",
+            "benefit_1": "Supports Normal Cortisol Levels*",
+            "benefit_2": "Supports Reduced Stress*",
+            "capsule": "outer",
+            "show_on_map": false,
+            "map_x": 49,
+            "map_y": 63
+          }
+        }
+      },
+      "block_order": [
+        "ingredient-1",
+        "ingredient-2",
+        "ingredient-3",
+        "ingredient-4",
+        "ingredient-5"
+      ],
+      "settings": {}
     }
   },
   "order": [
@@ -649,6 +730,7 @@
     "spacer_Qx6dgE",
     "ingredients_science_y8Xx48",
     "spacer_9c4dgr",
+    "ingredients-library",
     "body_signals_Xk9rbt",
     "spacer_8cWzTK",
     "batch_verified_XNXjXP",
