@@ -25,7 +25,7 @@
 
     <div class="ingredients-library__grid" data-il-view="list">
       {%- for block in section.blocks -%}
-        <div class="ingredients-library__card" {{ block.shopify_attributes }}>
+        <div class="ingredients-library__card" data-il-card {{ block.shopify_attributes }}{% if forloop.index > section.settings.initial_count and request.design_mode == false %} hidden{% endif %}>
           <div class="ingredients-library__media">
             {% if block.settings.image != blank %}
               {{ block.settings.image | image_url: width: 900 | image_tag: loading: 'lazy', alt: block.settings.name }}
@@ -57,6 +57,15 @@
           </div>
         </div>
       {%- endfor -%}
+
+      {%- if section.blocks.size > section.settings.initial_count and section.settings.more_card_button != blank -%}
+        <div class="ingredients-library__explore" data-il-explore>
+          {% if section.settings.more_card_heading != blank %}
+            <h3 class="ingredients-library__explore-title">{{ section.settings.more_card_heading }}</h3>
+          {% endif %}
+          <button type="button" class="primary-btn" data-il-more>{{ section.settings.more_card_button }}</button>
+        </div>
+      {%- endif -%}
     </div>
 
     <div class="ingredients-library__map-view" data-il-view="map" hidden>
@@ -145,6 +154,19 @@
 
     var lastTrigger = null;
 
+    // "See more" — reveal hidden cards in batches, hide the button when all are shown
+    var moreBtn = section.querySelector('[data-il-more]');
+    var explore = section.querySelector('[data-il-explore]');
+    var batch = {{ section.settings.load_count }};
+    function hiddenCards() { return section.querySelectorAll('[data-il-card][hidden]'); }
+    if (moreBtn) {
+      moreBtn.addEventListener('click', function () {
+        var left = hiddenCards();
+        for (var i = 0; i < left.length && i < batch; i++) left[i].hidden = false;
+        if (!hiddenCards().length && explore) explore.hidden = true;
+      });
+    }
+
     section.querySelectorAll('[data-il-tab]').forEach(function (tab) {
       tab.addEventListener('click', function () {
         var view = tab.dataset.ilTab;
@@ -227,6 +249,46 @@
       "type": "image_picker",
       "id": "map_image",
       "label": "World map image"
+    },
+    {
+      "type": "header",
+      "content": "See more"
+    },
+    {
+      "type": "range",
+      "id": "initial_count",
+      "label": "Ingredients shown on load",
+      "min": 3,
+      "max": 15,
+      "step": 1,
+      "default": 5
+    },
+    {
+      "type": "range",
+      "id": "load_count",
+      "label": "Ingredients revealed per click",
+      "min": 1,
+      "max": 30,
+      "step": 1,
+      "default": 30,
+      "info": "Keep high to reveal everything at once. The button hides when all ingredients are showing."
+    },
+    {
+      "type": "text",
+      "id": "more_card_heading",
+      "label": "See more card heading",
+      "default": "Explore More Ingredients"
+    },
+    {
+      "type": "text",
+      "id": "more_card_button",
+      "label": "See more button text",
+      "default": "See More",
+      "info": "Leave empty to hide the card."
+    },
+    {
+      "type": "header",
+      "content": "Labels"
     },
     {
       "type": "text",
