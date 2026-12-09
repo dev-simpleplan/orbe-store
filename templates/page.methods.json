@@ -206,51 +206,8 @@
       "type": "spacer",
       "name": "Spacer",
       "settings": {
-        "spacer_height": 120,
+        "spacer_height": 80,
         "custom_class": ""
-      }
-    },
-    "feature-ingredients": {
-      "type": "feature-ingredients",
-      "blocks": {
-        "ingredient_7W6cEE": {
-          "type": "ingredient",
-          "settings": {
-            "image": "shopify://shop_images/57d7cf59bd2d1c39a38ef5a08c98ef52f8c838d7.png",
-            "title": "Ashwgandha",
-            "text": "Folate (as Quatrefolic® 6S-5-Methyltetrahydrofolate [Glucosamine Salt]) — 220.00 mcg",
-            "link_text": "Learn more",
-            "link": "#!"
-          }
-        },
-        "ingredient_97yBdU": {
-          "type": "ingredient",
-          "settings": {
-            "image": "shopify://shop_images/Rectangle_3468622.png",
-            "title": "Biotin",
-            "text": "Folate (as Quatrefolic® 6S-5-Methyltetrahydrofolate [Glucosamine Salt]) — 220.00 mcg",
-            "link_text": "Learn more",
-            "link": "#!"
-          }
-        },
-        "ingredient_KtbxHj": {
-          "type": "ingredient",
-          "settings": {
-            "image": "shopify://shop_images/Rectangle_3468622_1.png",
-            "title": "Calcium HBM",
-            "text": "Folate (as Quatrefolic® 6S-5-Methyltetrahydrofolate [Glucosamine Salt]) — 220.00 mcg",
-            "link_text": "Learn more",
-            "link": "#!"
-          }
-        }
-      },
-      "block_order": [
-        "ingredient_7W6cEE",
-        "ingredient_97yBdU",
-        "ingredient_KtbxHj"
-      ],
-      "settings": {
-        "heading": "Ingredients With Intention"
       }
     },
     "ingredients_grid_c6VL4t": {
@@ -429,7 +386,7 @@
       "type": "spacer",
       "name": "Spacer",
       "settings": {
-        "spacer_height": 120,
+        "spacer_height": 80,
         "custom_class": ""
       }
     },
@@ -688,7 +645,6 @@
     "spacer_wbAF4K",
     "clinical-research",
     "spacer_V68AHw",
-    "feature-ingredients",
     "ingredients_grid_c6VL4t",
     "spacer_Rr6LmG",
     "batch-verified",
