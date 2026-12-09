@@ -220,8 +220,184 @@
         "list_label": "List View",
         "map_label": "Map View",
         "map_heading": "Every Ingredient Plays A Role.",
+        "initial_count": 5,
+        "load_count": 30,
+        "more_card_heading": "Explore More Ingredients",
+        "more_card_button": "See More",
         "benefits_label": "Benefits",
         "more_label": "Learn More",
+        "location_label": "Final location of manufacturing"
+      }
+    },
+    "ingredients-grid": {
+      "type": "ingredients-grid",
+      "blocks": {
+        "ingredient-1": {
+          "type": "ingredient",
+          "settings": {
+            "image": "shopify://shop_images/Golden_Algal_Oil_and_Seaweed.png",
+            "name": "Vegan Omega-3 DHA",
+            "details": "Form:  Algal Oil from Schizochytrium sp.\nDose: 405 mg DHA per serving",
+            "benefit_1": "Supports brain and eye function",
+            "benefit_2": "Supports cardiovascular health",
+            "benefit_3": "",
+            "source": "Algal oil 45%, from the microalgae Schizochytrium sp.",
+            "supplier": "",
+            "location": "Satara, Maharashtra, India"
+          }
+        },
+        "ingredient-2": {
+          "type": "ingredient",
+          "settings": {
+            "image": "shopify://shop_images/Off-White_Powder_and_Branching_Lichen.png",
+            "name": "Vitamin D3",
+            "details": "Form: Vitashine™ Cholecalciferol, from lichen\nDose: 600 IU per serving",
+            "benefit_1": "Supports Calcium absorption, bone strength",
+            "benefit_2": "Supports immune function and mood.",
+            "benefit_3": "",
+            "source": "Vitashine™ cholecalciferol from lichen (whole plant)",
+            "supplier": "",
+            "location": "Satara, Maharashtra, India"
+          }
+        },
+        "ingredient-3": {
+          "type": "ingredient",
+          "settings": {
+            "image": "shopify://shop_images/Golden_Vitamin_E_Oil_with_Canola_Blossoms.png",
+            "name": "Vitamin E",
+            "details": "Form: D-Alpha Tocopherol from mixed tocopherols (Brassica Napus) \nDose: 10 mg per serving",
+            "benefit_1": "Supports Cell membrane protection and skin health",
+            "benefit_2": "Protects the DHA in this capsule from oxidising",
+            "benefit_3": "",
+            "source": "Alpha tocopherol from mixed tocopherols, from Brassica napus (rapeseed) seed",
+            "supplier": "",
+            "location": "Satara, Maharashtra, India"
+          }
+        },
+        "ingredient-4": {
+          "type": "ingredient",
+          "settings": {
+            "image": "shopify://shop_images/Canola_Oil_with_Golden_Blossoms_and_Seeds.png",
+            "name": "Vitamin K2",
+            "details": "Form: MenaQ7® Menaquinone-7 (MK-7)\nDose: 55 mcg per serving",
+            "benefit_1": "Supports bone mineralisation and cardiovascular health",
+            "benefit_2": "Activates the proteins that put calcium into your bones",
+            "benefit_3": "",
+            "source": "MenaQ7® Menaquinone-7 (MK-7)",
+            "supplier": "",
+            "location": "Satara, Maharashtra, India"
+          }
+        },
+        "ingredient-5": {
+          "type": "ingredient",
+          "settings": {
+            "image": "shopify://shop_images/Reddish_Powder_in_Glass_Dish.png",
+            "name": "Iron",
+            "details": "Form: Ferrochel® Ferrous Bisglycinate Chelate \nDose: 20.88 mg per serving",
+            "benefit_1": "Supports haemoglobin production and oxygen transport",
+            "benefit_2": "Adequate iron helps reduce tiredness and supports stamina",
+            "benefit_3": "",
+            "source": "Ferrochel® ferrous bisglycinate chelate",
+            "supplier": "",
+            "location": "Satara, Maharashtra, India"
+          }
+        },
+        "ingredient-6": {
+          "type": "ingredient",
+          "settings": {
+            "image": "shopify://shop_images/Folate_Powder_with_Fresh_Greens.png",
+            "name": "Folate",
+            "details": "Form: Quatrefolic® (6S)-5-Methyltetrahydrofolate, Glucosamine Salt\nDose: 220 mcg per serving",
+            "benefit_1": "Supports red blood cell formation",
+            "benefit_2": "Supports DNA synthesis, cell renewal",
+            "benefit_3": "",
+            "source": "Quatrefolic® (6S)-5-methyltetrahydrofolate, glucosamine salt",
+            "supplier": "",
+            "location": "Satara, Maharashtra, India"
+          }
+        },
+        "ingredient-7": {
+          "type": "ingredient",
+          "settings": {
+            "image": "shopify://shop_images/Magenta_Powder_in_Glass_Bowl.png",
+            "name": "Vitamin B12",
+            "details": "Form: Methylcobalamin \nDose: 2.2 mcg per serving.",
+            "benefit_1": "Supports energy metabolism & nerve function",
+            "benefit_2": "Supports mental clarity",
+            "benefit_3": "",
+            "source": "Methylcobalamin",
+            "supplier": "",
+            "location": "Satara, Maharashtra, India"
+          }
+        },
+        "ingredient-8": {
+          "type": "ingredient",
+          "settings": {
+            "image": "shopify://shop_images/Crystalline_Granules_with_Green_Leaves_1.png",
+            "name": "Magnesium",
+            "details": "Form: Magnesium Bisglycinate \nDose: 55 mg per serving",
+            "benefit_1": "Supports sleep quality & muscle relaxation",
+            "benefit_2": "Helps the body convert vitamin D into its usable form.",
+            "benefit_3": "",
+            "source": "Magnesium bisglycinate",
+            "supplier": "",
+            "location": "Satara, Maharashtra, India"
+          }
+        },
+        "ingredient-9": {
+          "type": "ingredient",
+          "settings": {
+            "image": "shopify://shop_images/Zinc_Powder_with_Fresh_Green_Leaves_1.png",
+            "name": "Zinc",
+            "details": "Form: Zinc Citrate \nDose: 7.128 mg per serving",
+            "benefit_1": "Supports Immune function, skin barrier health",
+            "benefit_2": "Supports wound healing and hormone regulation",
+            "benefit_3": "",
+            "source": "Zinc citrate",
+            "supplier": "",
+            "location": "Satara, Maharashtra, India"
+          }
+        },
+        "ingredient-10": {
+          "type": "ingredient",
+          "settings": {
+            "image": "shopify://shop_images/Mineral_Powder_Bowl_with_Green_Leaves_1.png",
+            "name": "Boron",
+            "details": "Form: Boron Proteonate \nDose: 1 mg per serving",
+            "benefit_1": "Supports bone metabolism and hormone balance",
+            "benefit_2": "Improves how the body holds on to calcium and magnesium",
+            "benefit_3": "",
+            "source": "Boron proteonate",
+            "supplier": "",
+            "location": "Satara, Maharashtra, India"
+          }
+        }
+      },
+      "block_order": [
+        "ingredient-1",
+        "ingredient-2",
+        "ingredient-3",
+        "ingredient-4",
+        "ingredient-5",
+        "ingredient-6",
+        "ingredient-7",
+        "ingredient-8",
+        "ingredient-9",
+        "ingredient-10"
+      ],
+      "disabled": true,
+      "settings": {
+        "heading": "Ingredients With Intention",
+        "text": "",
+        "background_color": "#000000",
+        "text_color": "#ffffff",
+        "padding_top": 60,
+        "padding_bottom": 60,
+        "initial_count": 3,
+        "load_count": 3,
+        "button_text": "View More",
+        "more_label": "Learn More",
+        "benefits_label": "Benefits",
         "location_label": "Final location of manufacturing"
       }
     },
@@ -434,113 +610,6 @@
       "settings": {
         "spacer_height": 70,
         "custom_class": ""
-      }
-    },
-    "ingredients-library": {
-      "type": "ingredients-library",
-      "blocks": {
-        "ingredient-1": {
-          "type": "ingredient",
-          "settings": {
-            "name": "Ashwagandha",
-            "details": "Folate (as Quatrefolic® 6S-5-Methyltetrahydrofolate [Glucosamine Salt]) — 220.00 mcg",
-            "benefit_1": "Supports Normal Cortisol Levels*",
-            "benefit_2": "Supports Reduced Stress*",
-            "benefit_3": "",
-            "capsule": "outer",
-            "source": "Ashwagandha Root & Leaf",
-            "supplier": "NutriScience Innovations, LLC",
-            "location": "Kerala, India",
-            "show_on_map": true,
-            "map_x": 69,
-            "map_y": 52
-          }
-        },
-        "ingredient-2": {
-          "type": "ingredient",
-          "settings": {
-            "name": "Biotin",
-            "details": "Folate (as Quatrefolic® 6S-5-Methyltetrahydrofolate [Glucosamine Salt]) — 220.00 mcg",
-            "benefit_1": "Supports Normal Cortisol Levels*",
-            "benefit_2": "Supports Reduced Stress*",
-            "benefit_3": "",
-            "capsule": "inner",
-            "source": "",
-            "supplier": "",
-            "location": "",
-            "show_on_map": true,
-            "map_x": 61,
-            "map_y": 51
-          }
-        },
-        "ingredient-3": {
-          "type": "ingredient",
-          "settings": {
-            "name": "Calcium HBM",
-            "details": "Folate (as Quatrefolic® 6S-5-Methyltetrahydrofolate [Glucosamine Salt]) — 220.00 mcg",
-            "benefit_1": "Supports Normal Cortisol Levels*",
-            "benefit_2": "Supports Reduced Stress*",
-            "benefit_3": "",
-            "capsule": "outer",
-            "source": "",
-            "supplier": "",
-            "location": "",
-            "show_on_map": true,
-            "map_x": 42,
-            "map_y": 22
-          }
-        },
-        "ingredient-4": {
-          "type": "ingredient",
-          "settings": {
-            "name": "Myo-inositol",
-            "details": "Folate (as Quatrefolic® 6S-5-Methyltetrahydrofolate [Glucosamine Salt]) — 220.00 mcg",
-            "benefit_1": "Supports Normal Cortisol Levels*",
-            "benefit_2": "Supports Reduced Stress*",
-            "benefit_3": "",
-            "capsule": "outer",
-            "source": "",
-            "supplier": "",
-            "location": "",
-            "show_on_map": true,
-            "map_x": 24,
-            "map_y": 51
-          }
-        },
-        "ingredient-5": {
-          "type": "ingredient",
-          "settings": {
-            "name": "Cocoa",
-            "details": "Folate (as Quatrefolic® 6S-5-Methyltetrahydrofolate [Glucosamine Salt]) — 220.00 mcg",
-            "benefit_1": "Supports Normal Cortisol Levels*",
-            "benefit_2": "Supports Reduced Stress*",
-            "benefit_3": "",
-            "capsule": "outer",
-            "source": "",
-            "supplier": "",
-            "location": "",
-            "show_on_map": false,
-            "map_x": 49,
-            "map_y": 63
-          }
-        }
-      },
-      "block_order": [
-        "ingredient-1",
-        "ingredient-2",
-        "ingredient-3",
-        "ingredient-4",
-        "ingredient-5"
-      ],
-      "settings": {
-        "heading": "Ingredients With Intention",
-        "text": "At ORBÉ, every ingredient is chosen for a clear purpose — how it works, how it absorbs, and how it supports your body over time. No excess, no guesswork — just thoughtful, science-guided formulation.",
-        "list_label": "List View",
-        "map_label": "Map View",
-        "map_heading": "Every Ingredient Plays A Role.",
-        "benefits_label": "Benefits",
-        "more_label": "Learn More",
-        "location_label": "Final location of manufacturing"
       }
     },
     "body_signals_Xk9rbt": {
@@ -953,164 +1022,6 @@
         "cta_text": "View All FAQs",
         "cta_link": "shopify://pages/faqs"
       }
-    },
-    "ingredients-grid": {
-      "type": "ingredients-grid",
-      "blocks": {
-        "ingredient-1": {
-          "type": "ingredient",
-          "settings": {
-            "image": "shopify://shop_images/Golden_Algal_Oil_and_Seaweed.png",
-            "name": "Vegan Omega-3 DHA",
-            "details": "Form:  Algal Oil from Schizochytrium sp.\nDose: 405 mg DHA per serving",
-            "benefit_1": "Supports brain and eye function",
-            "benefit_2": "Supports cardiovascular health",
-            "benefit_3": "",
-            "source": "Algal oil 45%, from the microalgae Schizochytrium sp.",
-            "supplier": "",
-            "location": "Satara, Maharashtra, India"
-          }
-        },
-        "ingredient-2": {
-          "type": "ingredient",
-          "settings": {
-            "image": "shopify://shop_images/Off-White_Powder_and_Branching_Lichen.png",
-            "name": "Vitamin D3",
-            "details": "Form: Vitashine™ Cholecalciferol, from lichen\nDose: 600 IU per serving",
-            "benefit_1": "Supports Calcium absorption, bone strength",
-            "benefit_2": "Supports immune function and mood.",
-            "benefit_3": "",
-            "source": "Vitashine™ cholecalciferol from lichen (whole plant)",
-            "supplier": "",
-            "location": "Satara, Maharashtra, India"
-          }
-        },
-        "ingredient-3": {
-          "type": "ingredient",
-          "settings": {
-            "image": "shopify://shop_images/Golden_Vitamin_E_Oil_with_Canola_Blossoms.png",
-            "name": "Vitamin E",
-            "details": "Form: D-Alpha Tocopherol from mixed tocopherols (Brassica Napus) \nDose: 10 mg per serving",
-            "benefit_1": "Supports Cell membrane protection and skin health",
-            "benefit_2": "Protects the DHA in this capsule from oxidising",
-            "benefit_3": "",
-            "source": "Alpha tocopherol from mixed tocopherols, from Brassica napus (rapeseed) seed",
-            "supplier": "",
-            "location": "Satara, Maharashtra, India"
-          }
-        },
-        "ingredient-4": {
-          "type": "ingredient",
-          "settings": {
-            "image": "shopify://shop_images/Canola_Oil_with_Golden_Blossoms_and_Seeds.png",
-            "name": "Vitamin K2",
-            "details": "Form: MenaQ7® Menaquinone-7 (MK-7)\nDose: 55 mcg per serving",
-            "benefit_1": "Supports bone mineralisation and cardiovascular health",
-            "benefit_2": "Activates the proteins that put calcium into your bones",
-            "benefit_3": "",
-            "source": "MenaQ7® Menaquinone-7 (MK-7)",
-            "supplier": "",
-            "location": "Satara, Maharashtra, India"
-          }
-        },
-        "ingredient-5": {
-          "type": "ingredient",
-          "settings": {
-            "image": "shopify://shop_images/Reddish_Powder_in_Glass_Dish.png",
-            "name": "Iron",
-            "details": "Form: Ferrochel® Ferrous Bisglycinate Chelate \nDose: 20.88 mg per serving",
-            "benefit_1": "Supports haemoglobin production and oxygen transport",
-            "benefit_2": "Adequate iron helps reduce tiredness and supports stamina",
-            "benefit_3": "",
-            "source": "Ferrochel® ferrous bisglycinate chelate",
-            "supplier": "",
-            "location": "Satara, Maharashtra, India"
-          }
-        },
-        "ingredient-6": {
-          "type": "ingredient",
-          "settings": {
-            "image": "shopify://shop_images/Folate_Powder_with_Fresh_Greens.png",
-            "name": "Folate",
-            "details": "Form: Quatrefolic® (6S)-5-Methyltetrahydrofolate, Glucosamine Salt\nDose: 220 mcg per serving",
-            "benefit_1": "Supports red blood cell formation",
-            "benefit_2": "Supports DNA synthesis, cell renewal",
-            "benefit_3": "",
-            "source": "Quatrefolic® (6S)-5-methyltetrahydrofolate, glucosamine salt",
-            "supplier": "",
-            "location": "Satara, Maharashtra, India"
-          }
-        },
-        "ingredient-7": {
-          "type": "ingredient",
-          "settings": {
-            "image": "shopify://shop_images/Magenta_Powder_in_Glass_Bowl.png",
-            "name": "Vitamin B12",
-            "details": "Form: Methylcobalamin \nDose: 2.2 mcg per serving.",
-            "benefit_1": "Supports energy metabolism & nerve function",
-            "benefit_2": "Supports mental clarity",
-            "benefit_3": "",
-            "source": "Methylcobalamin",
-            "supplier": "",
-            "location": "Satara, Maharashtra, India"
-          }
-        },
-        "ingredient-8": {
-          "type": "ingredient",
-          "settings": {
-            "image": "shopify://shop_images/Crystalline_Granules_with_Green_Leaves_1.png",
-            "name": "Magnesium",
-            "details": "Form: Magnesium Bisglycinate \nDose: 55 mg per serving",
-            "benefit_1": "Supports sleep quality & muscle relaxation",
-            "benefit_2": "Helps the body convert vitamin D into its usable form.",
-            "benefit_3": "",
-            "source": "Magnesium bisglycinate",
-            "supplier": "",
-            "location": "Satara, Maharashtra, India"
-          }
-        },
-        "ingredient-9": {
-          "type": "ingredient",
-          "settings": {
-            "image": "shopify://shop_images/Zinc_Powder_with_Fresh_Green_Leaves_1.png",
-            "name": "Zinc",
-            "details": "Form: Zinc Citrate \nDose: 7.128 mg per serving",
-            "benefit_1": "Supports Immune function, skin barrier health",
-            "benefit_2": "Supports wound healing and hormone regulation",
-            "benefit_3": "",
-            "source": "Zinc citrate",
-            "supplier": "",
-            "location": "Satara, Maharashtra, India"
-          }
-        },
-        "ingredient-10": {
-          "type": "ingredient",
-          "settings": {
-            "image": "shopify://shop_images/Mineral_Powder_Bowl_with_Green_Leaves_1.png",
-            "name": "Boron",
-            "details": "Form: Boron Proteonate \nDose: 1 mg per serving",
-            "benefit_1": "Supports bone metabolism and hormone balance",
-            "benefit_2": "Improves how the body holds on to calcium and magnesium",
-            "benefit_3": "",
-            "source": "Boron proteonate",
-            "supplier": "",
-            "location": "Satara, Maharashtra, India"
-          }
-        }
-      },
-      "block_order": [
-        "ingredient-1",
-        "ingredient-2",
-        "ingredient-3",
-        "ingredient-4",
-        "ingredient-5",
-        "ingredient-6",
-        "ingredient-7",
-        "ingredient-8",
-        "ingredient-9",
-        "ingredient-10"
-      ],
-      "settings": {}
     }
   },
   "order": [
@@ -1125,7 +1036,6 @@
     "spacer_Qx6dgE",
     "ingredients_science_y8Xx48",
     "spacer_9c4dgr",
-    "ingredients-library",
     "body_signals_Xk9rbt",
     "spacer_8cWzTK",
     "batch_verified_XNXjXP",
