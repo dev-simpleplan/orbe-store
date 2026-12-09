@@ -99,15 +99,15 @@
         "step_RnkLnB": {
           "type": "step",
           "settings": {
-            "title": "Research",
-            "description": "Our formulas are built on real research, proven nutrient forms, and careful testing. Everything we create is grounded in evidence and not assumptions or trends."
+            "title": "Strain Selection",
+            "description": "We evaluate probiotic strains based on documented efficacy and compatibility with human biology."
           }
         },
         "step_dpLGt9": {
           "type": "step",
           "settings": {
-            "title": "Research",
-            "description": "Our formulas are built on real research, proven nutrient forms, and careful testing. Everything we create is grounded in evidence and not assumptions or trends."
+            "title": "Clinical Validation",
+            "description": "Formulations are evaluated through rigorous testing including double-blind, placebo-controlled trials."
           }
         }
       },
