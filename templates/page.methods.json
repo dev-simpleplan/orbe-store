@@ -20,7 +20,8 @@
     "spacer1": {
       "type": "spacer",
       "settings": {
-        "spacer_height": 120
+        "spacer_height": 120,
+        "custom_class": ""
       }
     },
     "smart-way-build": {
@@ -35,7 +36,8 @@
       "type": "spacer",
       "name": "Spacer",
       "settings": {
-        "spacer_height": 120
+        "spacer_height": 120,
+        "custom_class": ""
       }
     },
     "that-scale": {
@@ -80,7 +82,8 @@
       "type": "spacer",
       "name": "Spacer",
       "settings": {
-        "spacer_height": 120
+        "spacer_height": 120,
+        "custom_class": ""
       }
     },
     "scientific-process": {
@@ -124,7 +127,8 @@
       "type": "spacer",
       "name": "Spacer",
       "settings": {
-        "spacer_height": 120
+        "spacer_height": 120,
+        "custom_class": ""
       }
     },
     "clinical-research": {
@@ -202,7 +206,8 @@
       "type": "spacer",
       "name": "Spacer",
       "settings": {
-        "spacer_height": 120
+        "spacer_height": 120,
+        "custom_class": ""
       }
     },
     "feature-ingredients": {
@@ -248,11 +253,184 @@
         "heading": "Ingredients With Intention"
       }
     },
+    "ingredients_grid_c6VL4t": {
+      "type": "ingredients-grid",
+      "blocks": {
+        "ingredient_raH7r3": {
+          "type": "ingredient",
+          "settings": {
+            "image": "shopify://shop_images/Golden_Algal_Oil_and_Seaweed.png",
+            "name": "Vegan Omega-3 DHA",
+            "details": "Form:  Algal Oil from Schizochytrium sp.\nDose: 405 mg DHA per serving",
+            "benefit_1": "Supports brain and eye function",
+            "benefit_2": "Supports cardiovascular health",
+            "benefit_3": "",
+            "source": "Algal oil 45%, from the microalgae Schizochytrium sp.",
+            "supplier": "",
+            "location": "Satara, Maharashtra, India"
+          }
+        },
+        "ingredient_ydr9RG": {
+          "type": "ingredient",
+          "settings": {
+            "image": "shopify://shop_images/Off-White_Powder_and_Branching_Lichen.png",
+            "name": "Vitamin D3",
+            "details": "Form: Vitashine™ Cholecalciferol, from lichen\nDose: 600 IU per serving",
+            "benefit_1": "Supports Calcium absorption, bone strength",
+            "benefit_2": "Supports immune function and mood.",
+            "benefit_3": "",
+            "source": "Vitashine™ cholecalciferol from lichen (whole plant)",
+            "supplier": "",
+            "location": "Satara, Maharashtra, India"
+          }
+        },
+        "ingredient_MMzExC": {
+          "type": "ingredient",
+          "settings": {
+            "image": "shopify://shop_images/Golden_Vitamin_E_Oil_with_Canola_Blossoms.png",
+            "name": "Vitamin E",
+            "details": "Form: D-Alpha Tocopherol from mixed tocopherols (Brassica Napus) \nDose: 10 mg per serving",
+            "benefit_1": "Supports Cell membrane protection and skin health",
+            "benefit_2": "Protects the DHA in this capsule from oxidising",
+            "benefit_3": "",
+            "source": "Alpha tocopherol from mixed tocopherols, from Brassica napus (rapeseed) seed",
+            "supplier": "",
+            "location": "Satara, Maharashtra, India"
+          }
+        },
+        "ingredient_wVBKtw": {
+          "type": "ingredient",
+          "settings": {
+            "image": "shopify://shop_images/Canola_Oil_with_Golden_Blossoms_and_Seeds.png",
+            "name": "Vitamin K2",
+            "details": "Form: MenaQ7® Menaquinone-7 (MK-7)\nDose: 55 mcg per serving",
+            "benefit_1": "Supports bone mineralisation and cardiovascular health",
+            "benefit_2": "Activates the proteins that put calcium into your bones",
+            "benefit_3": "",
+            "source": "MenaQ7® Menaquinone-7 (MK-7)",
+            "supplier": "",
+            "location": "Satara, Maharashtra, India"
+          }
+        },
+        "ingredient_ihLqEM": {
+          "type": "ingredient",
+          "settings": {
+            "image": "shopify://shop_images/Reddish_Powder_in_Glass_Dish.png",
+            "name": "Iron",
+            "details": "Form: Ferrochel® Ferrous Bisglycinate Chelate \nDose: 20.88 mg per serving",
+            "benefit_1": "Supports haemoglobin production and oxygen transport",
+            "benefit_2": "Adequate iron helps reduce tiredness and supports stamina",
+            "benefit_3": "",
+            "source": "Ferrochel® ferrous bisglycinate chelate",
+            "supplier": "",
+            "location": "Satara, Maharashtra, India"
+          }
+        },
+        "ingredient_craNKf": {
+          "type": "ingredient",
+          "settings": {
+            "image": "shopify://shop_images/Folate_Powder_with_Fresh_Greens.png",
+            "name": "Folate",
+            "details": "Form: Quatrefolic® (6S)-5-Methyltetrahydrofolate, Glucosamine Salt\nDose: 220 mcg per serving",
+            "benefit_1": "Supports red blood cell formation",
+            "benefit_2": "Supports DNA synthesis, cell renewal",
+            "benefit_3": "",
+            "source": "Quatrefolic® (6S)-5-methyltetrahydrofolate, glucosamine salt",
+            "supplier": "",
+            "location": "Satara, Maharashtra, India"
+          }
+        },
+        "ingredient_nPMqgr": {
+          "type": "ingredient",
+          "settings": {
+            "image": "shopify://shop_images/Magenta_Powder_in_Glass_Bowl.png",
+            "name": "Vitamin B12",
+            "details": "Form: Methylcobalamin \nDose: 2.2 mcg per serving.",
+            "benefit_1": "Supports energy metabolism & nerve function",
+            "benefit_2": "Supports mental clarity",
+            "benefit_3": "",
+            "source": "Methylcobalamin",
+            "supplier": "",
+            "location": "Satara, Maharashtra, India"
+          }
+        },
+        "ingredient_kQgPBE": {
+          "type": "ingredient",
+          "settings": {
+            "image": "shopify://shop_images/Crystalline_Granules_with_Green_Leaves_1.png",
+            "name": "Magnesium",
+            "details": "Form: Magnesium Bisglycinate \nDose: 55 mg per serving",
+            "benefit_1": "Supports sleep quality & muscle relaxation",
+            "benefit_2": "Helps the body convert vitamin D into its usable form.",
+            "benefit_3": "",
+            "source": "Magnesium bisglycinate",
+            "supplier": "",
+            "location": "Satara, Maharashtra, India"
+          }
+        },
+        "ingredient_hbkH6P": {
+          "type": "ingredient",
+          "settings": {
+            "image": "shopify://shop_images/Zinc_Powder_with_Fresh_Green_Leaves_1.png",
+            "name": "Zinc",
+            "details": "Form: Zinc Citrate \nDose: 7.128 mg per serving",
+            "benefit_1": "Supports Immune function, skin barrier health",
+            "benefit_2": "Supports wound healing and hormone regulation",
+            "benefit_3": "",
+            "source": "Zinc citrate",
+            "supplier": "",
+            "location": "Satara, Maharashtra, India"
+          }
+        },
+        "ingredient_PP3zKn": {
+          "type": "ingredient",
+          "settings": {
+            "image": "shopify://shop_images/Mineral_Powder_Bowl_with_Green_Leaves_1.png",
+            "name": "Boron",
+            "details": "Form: Boron Proteonate \nDose: 1 mg per serving",
+            "benefit_1": "Supports bone metabolism and hormone balance",
+            "benefit_2": "Improves how the body holds on to calcium and magnesium",
+            "benefit_3": "",
+            "source": "Boron proteonate",
+            "supplier": "",
+            "location": "Satara, Maharashtra, India"
+          }
+        }
+      },
+      "block_order": [
+        "ingredient_raH7r3",
+        "ingredient_ydr9RG",
+        "ingredient_MMzExC",
+        "ingredient_wVBKtw",
+        "ingredient_ihLqEM",
+        "ingredient_craNKf",
+        "ingredient_nPMqgr",
+        "ingredient_kQgPBE",
+        "ingredient_hbkH6P",
+        "ingredient_PP3zKn"
+      ],
+      "name": "Ingredients Grid",
+      "settings": {
+        "heading": "Ingredients With Intention",
+        "text": "",
+        "background_color": "#000000",
+        "text_color": "#ffffff",
+        "padding_top": 60,
+        "padding_bottom": 60,
+        "initial_count": 3,
+        "load_count": 3,
+        "button_text": "View More",
+        "more_label": "Learn More",
+        "benefits_label": "Benefits",
+        "location_label": "Final location of manufacturing"
+      }
+    },
     "spacer_Rr6LmG": {
       "type": "spacer",
       "name": "Spacer",
       "settings": {
-        "spacer_height": 120
+        "spacer_height": 120,
+        "custom_class": ""
       }
     },
     "batch-verified": {
@@ -313,7 +491,9 @@
       ],
       "settings": {
         "heading": "Every Batch Independently Verified",
-        "image": "shopify://shop_images/Rectangle_3468672.png"
+        "subheading": "",
+        "image": "shopify://shop_images/Rectangle_3468672.png",
+        "testedby": ""
       }
     },
     "certified-by": {
@@ -323,49 +503,77 @@
           "type": "certificate",
           "settings": {
             "image": "shopify://shop_images/c70552307b2ca6e7a16daa09f020767b678b019d.png",
-            "alt": "Certification logo"
+            "alt": "Certification logo",
+            "title": "",
+            "info": "",
+            "why_heading": "Why it matters",
+            "why_text": ""
           }
         },
         "certificate_8LBn9k": {
           "type": "certificate",
           "settings": {
             "image": "shopify://shop_images/073fbe87f14eccd8889c85c998a1cb00ee62ec20.png",
-            "alt": "Certification logo"
+            "alt": "Certification logo",
+            "title": "",
+            "info": "",
+            "why_heading": "Why it matters",
+            "why_text": ""
           }
         },
         "certificate_bC6LFf": {
           "type": "certificate",
           "settings": {
             "image": "shopify://shop_images/40538656897b1b060106c315841c017a668e6d0d.png",
-            "alt": "Certification logo"
+            "alt": "Certification logo",
+            "title": "",
+            "info": "",
+            "why_heading": "Why it matters",
+            "why_text": ""
           }
         },
         "certificate_R8PtL6": {
           "type": "certificate",
           "settings": {
             "image": "shopify://shop_images/45dfe35695e2ece93affd92df0e7ab931125f27d.png",
-            "alt": "Certification logo"
+            "alt": "Certification logo",
+            "title": "",
+            "info": "",
+            "why_heading": "Why it matters",
+            "why_text": ""
           }
         },
         "certificate_6DgXgi": {
           "type": "certificate",
           "settings": {
             "image": "shopify://shop_images/01650e751b85b6dcdcc369b9c0b83de1b176f161.png",
-            "alt": "Certification logo"
+            "alt": "Certification logo",
+            "title": "",
+            "info": "",
+            "why_heading": "Why it matters",
+            "why_text": ""
           }
         },
         "certificate_Tx96NA": {
           "type": "certificate",
           "settings": {
             "image": "shopify://shop_images/ba8ce2db94c33848ad519c53dad7d42a11f0c78e.png",
-            "alt": "Certification logo"
+            "alt": "Certification logo",
+            "title": "",
+            "info": "",
+            "why_heading": "Why it matters",
+            "why_text": ""
           }
         },
         "certificate_gNCtmx": {
           "type": "certificate",
           "settings": {
             "image": "shopify://shop_images/f08c27ba88bd0a33289b25134d228b87432edca1.png",
-            "alt": "Certification logo"
+            "alt": "Certification logo",
+            "title": "",
+            "info": "",
+            "why_heading": "Why it matters",
+            "why_text": ""
           }
         }
       },
@@ -396,7 +604,8 @@
       "type": "spacer",
       "name": "Spacer",
       "settings": {
-        "spacer_height": 120
+        "spacer_height": 120,
+        "custom_class": ""
       }
     },
     "new_faq_section_n49mMB": {
@@ -449,7 +658,8 @@
       "type": "spacer",
       "name": "Spacer",
       "settings": {
-        "spacer_height": 120
+        "spacer_height": 120,
+        "custom_class": ""
       }
     },
     "serum-legal": {
@@ -479,6 +689,7 @@
     "clinical-research",
     "spacer_V68AHw",
     "feature-ingredients",
+    "ingredients_grid_c6VL4t",
     "spacer_Rr6LmG",
     "batch-verified",
     "certified-by",
