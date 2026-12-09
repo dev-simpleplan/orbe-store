@@ -8343,3 +8343,27 @@ header.ic-hero {
     padding: 14px 14px 30px;
   }
 }
+
+/* ===== Ingredients grid (dark, view more) ===== */
+.ingredients-grid__head {
+  margin-bottom: 40px;
+}
+
+.ingredients-grid__title,
+.ingredients-grid__intro {
+  color: var(--ig-text, #fff);
+}
+
+.ingredients-grid [hidden] {
+  display: none !important;
+}
+
+.ingredients-grid__more {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.ingredients-grid .ingredients-library__foot {
+  padding-top: 40px;
+}

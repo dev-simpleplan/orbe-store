@@ -1,0 +1,323 @@
+{%- assign ig_id = 'ingredients-grid-' | append: section.id -%}
+
+<section class="ingredients-grid" id="{{ ig_id }}" style="background: {{ section.settings.background_color }}; padding-top: {{ section.settings.padding_top }}px; padding-bottom: {{ section.settings.padding_bottom }}px; --ig-text: {{ section.settings.text_color }};">
+  <div class="container">
+    <div class="ingredients-library__head ingredients-grid__head">
+      {% if section.settings.heading != blank %}
+        <h2 class="ingredients-library__title ingredients-grid__title">{{ section.settings.heading }}</h2>
+      {% endif %}
+      {% if section.settings.text != blank %}
+        <p class="ingredients-library__intro ingredients-grid__intro">{{ section.settings.text }}</p>
+      {% endif %}
+    </div>
+
+    <div class="ingredients-library__grid">
+      {%- for block in section.blocks -%}
+        <div class="ingredients-library__card" data-il-card {{ block.shopify_attributes }}{% if forloop.index > section.settings.initial_count and request.design_mode == false %} hidden{% endif %}>
+          <div class="ingredients-library__media">
+            {% if block.settings.image != blank %}
+              {{ block.settings.image | image_url: width: 900 | image_tag: loading: 'lazy', alt: block.settings.name }}
+            {% else %}
+              {{ 'image' | placeholder_svg_tag: 'placeholder-svg' }}
+            {% endif %}
+          </div>
+          <div class="ingredients-library__body">
+            <h3 class="ingredients-library__name">{{ block.settings.name }}</h3>
+            {% if block.settings.details != blank %}
+              <p class="ingredients-library__details">{{ block.settings.details | newline_to_br }}</p>
+            {% endif %}
+            <div class="ingredients-library__foot">
+              <button type="button" class="ingredients-library__more" data-il-open="{{ block.id }}">{{ section.settings.more_label }}</button>
+            </div>
+          </div>
+        </div>
+      {%- endfor -%}
+    </div>
+
+    {%- if section.blocks.size > section.settings.initial_count and section.settings.button_text != blank -%}
+      <div class="ingredients-grid__more" data-il-explore>
+        <button type="button" class="primary-btn" data-il-more>{{ section.settings.button_text }}</button>
+      </div>
+    {%- endif -%}
+  </div>
+
+  <div class="ingredients-drawer" id="{{ ig_id }}-drawer" aria-hidden="true">
+    <div class="ingredients-drawer__overlay" data-il-close></div>
+    <div class="ingredients-drawer__panel" role="dialog" aria-modal="true" data-lenis-prevent>
+      <button type="button" class="ingredients-drawer__close" data-il-close aria-label="Close">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true"><path d="M2 2l20 20M22 2L2 22"/></svg>
+      </button>
+
+      {%- for block in section.blocks -%}
+        <div class="ingredients-drawer__item" data-il-item="{{ block.id }}" hidden>
+          {% if block.settings.image != blank %}
+            <div class="ingredients-drawer__media">
+              {{ block.settings.image | image_url: width: 1200 | image_tag: loading: 'lazy', alt: block.settings.name }}
+            </div>
+          {% endif %}
+          <h3 class="ingredients-drawer__name">{{ block.settings.name }}</h3>
+          {% if block.settings.details != blank %}
+            <p class="ingredients-drawer__details">{{ block.settings.details | newline_to_br }}</p>
+          {% endif %}
+
+          <div class="ingredients-drawer__info">
+            <ul class="ingredients-drawer__facts">
+              {% if block.settings.source != blank %}
+                <li><span>Source</span>{{ block.settings.source }}</li>
+              {% endif %}
+              {% if block.settings.supplier != blank %}
+                <li><span>Supplier</span>{{ block.settings.supplier }}</li>
+              {% endif %}
+              {% if block.settings.location != blank %}
+                <li><span>{{ section.settings.location_label }}</span>{{ block.settings.location }}</li>
+              {% endif %}
+            </ul>
+
+            {% if block.settings.benefit_1 != blank or block.settings.benefit_2 != blank or block.settings.benefit_3 != blank %}
+              <div>
+                <p class="ingredients-library__label">{{ section.settings.benefits_label }}</p>
+                <ul class="ingredients-library__benefits">
+                  {% if block.settings.benefit_1 != blank %}<li>{{ block.settings.benefit_1 }}</li>{% endif %}
+                  {% if block.settings.benefit_2 != blank %}<li>{{ block.settings.benefit_2 }}</li>{% endif %}
+                  {% if block.settings.benefit_3 != blank %}<li>{{ block.settings.benefit_3 }}</li>{% endif %}
+                </ul>
+              </div>
+            {% endif %}
+          </div>
+        </div>
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+
+<script>
+  (function () {
+    var section = document.getElementById('{{ ig_id }}');
+    var drawer = document.getElementById('{{ ig_id }}-drawer');
+    if (!section || !drawer) return;
+
+    // Move the drawer to <body> so it sits above the header
+    document.querySelectorAll('body > #{{ ig_id }}-drawer').forEach(function (old) { old.remove(); });
+    document.body.appendChild(drawer);
+
+    var lastTrigger = null;
+
+    // "See more" — reveal hidden cards in batches, hide the button when all are shown
+    var moreBtn = section.querySelector('[data-il-more]');
+    var moreWrap = section.querySelector('[data-il-explore]');
+    var batch = {{ section.settings.load_count }};
+    function hiddenCards() { return section.querySelectorAll('[data-il-card][hidden]'); }
+    if (moreBtn) {
+      moreBtn.addEventListener('click', function () {
+        var left = hiddenCards();
+        for (var i = 0; i < left.length && i < batch; i++) left[i].hidden = false;
+        if (!hiddenCards().length && moreWrap) moreWrap.hidden = true;
+      });
+    }
+
+    function open(id, trigger) {
+      drawer.querySelectorAll('[data-il-item]').forEach(function (item) { item.hidden = item.dataset.ilItem !== id; });
+      lastTrigger = trigger;
+      drawer.querySelector('.ingredients-drawer__panel').scrollTop = 0;
+      drawer.classList.add('is-open');
+      drawer.setAttribute('aria-hidden', 'false');
+      document.documentElement.style.overflow = 'hidden';
+      if (window.lenis) window.lenis.stop();
+      setTimeout(function () { drawer.querySelector('.ingredients-drawer__close').focus(); }, 50);
+    }
+
+    function close() {
+      drawer.classList.remove('is-open');
+      drawer.setAttribute('aria-hidden', 'true');
+      document.documentElement.style.overflow = '';
+      if (window.lenis) window.lenis.start();
+      if (lastTrigger) lastTrigger.focus({ preventScroll: true });
+    }
+
+    section.addEventListener('click', function (e) {
+      var trigger = e.target.closest('[data-il-open]');
+      if (trigger) open(trigger.dataset.ilOpen, trigger);
+    });
+    drawer.addEventListener('click', function (e) {
+      if (e.target.closest('[data-il-close]')) close();
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && drawer.classList.contains('is-open')) close();
+    });
+  })();
+</script>
+{% schema %}
+{
+  "name": "Ingredients Grid",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Ingredients With Intention"
+    },
+    {
+      "type": "textarea",
+      "id": "text",
+      "label": "Paragraph (optional)"
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Background color",
+      "default": "#000000"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Heading text color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Top padding",
+      "min": 0,
+      "max": 200,
+      "step": 10,
+      "unit": "px",
+      "default": 60
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Bottom padding",
+      "min": 0,
+      "max": 200,
+      "step": 10,
+      "unit": "px",
+      "default": 60
+    },
+    {
+      "type": "header",
+      "content": "View more"
+    },
+    {
+      "type": "range",
+      "id": "initial_count",
+      "label": "Ingredients shown on load",
+      "min": 3,
+      "max": 15,
+      "step": 1,
+      "default": 3
+    },
+    {
+      "type": "range",
+      "id": "load_count",
+      "label": "Ingredients revealed per click",
+      "min": 1,
+      "max": 30,
+      "step": 1,
+      "default": 3,
+      "info": "The button hides when all ingredients are showing."
+    },
+    {
+      "type": "text",
+      "id": "button_text",
+      "label": "View more button text",
+      "default": "View More"
+    },
+    {
+      "type": "header",
+      "content": "Labels"
+    },
+    {
+      "type": "text",
+      "id": "more_label",
+      "label": "Learn more label",
+      "default": "Learn More"
+    },
+    {
+      "type": "text",
+      "id": "benefits_label",
+      "label": "Benefits label (sidebar)",
+      "default": "Benefits"
+    },
+    {
+      "type": "text",
+      "id": "location_label",
+      "label": "Location label (sidebar)",
+      "default": "Final location of manufacturing"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "ingredient",
+      "name": "Ingredient",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        },
+        {
+          "type": "text",
+          "id": "name",
+          "label": "Name",
+          "default": "Ashwagandha"
+        },
+        {
+          "type": "textarea",
+          "id": "details",
+          "label": "Short details"
+        },
+        {
+          "type": "text",
+          "id": "benefit_1",
+          "label": "Benefit 1"
+        },
+        {
+          "type": "text",
+          "id": "benefit_2",
+          "label": "Benefit 2"
+        },
+        {
+          "type": "text",
+          "id": "benefit_3",
+          "label": "Benefit 3"
+        },
+        {
+          "type": "header",
+          "content": "Sidebar details"
+        },
+        {
+          "type": "text",
+          "id": "source",
+          "label": "Source"
+        },
+        {
+          "type": "text",
+          "id": "supplier",
+          "label": "Supplier"
+        },
+        {
+          "type": "text",
+          "id": "location",
+          "label": "Location"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Ingredients Grid",
+      "blocks": [
+        {
+          "type": "ingredient"
+        },
+        {
+          "type": "ingredient"
+        },
+        {
+          "type": "ingredient"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}
