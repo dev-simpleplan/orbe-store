@@ -53,7 +53,7 @@
       "name": "Blog Newsletter",
       "settings": {
         "heading": "Sign Up For Our Free Weekly Newsletter",
-        "text": "Lorem ipsum dolor sit amet consectetur. Lectus molestie nisi vitae leo et consectetur.",
+        "text": "You'll get an email once a month. We'll never share it.",
         "placeholder": "Enter email address",
         "button_text": "Subscribe",
         "success_text": "Thanks for subscribing!",
