@@ -216,7 +216,7 @@
         "ingredient_raH7r3": {
           "type": "ingredient",
           "settings": {
-            "image": "shopify://shop_images/Golden_Algal_Oil_and_Seaweed.png",
+            "image": "shopify://shop_images/Vegan_omega_3.png",
             "name": "Vegan Omega-3 DHA",
             "details": "Form:  Algal Oil from Schizochytrium sp.\nDose: 405 mg DHA per serving",
             "benefit_1": "Supports brain and eye function",
@@ -230,7 +230,7 @@
         "ingredient_ydr9RG": {
           "type": "ingredient",
           "settings": {
-            "image": "shopify://shop_images/Off-White_Powder_and_Branching_Lichen.png",
+            "image": "shopify://shop_images/vitamin_d_3.png",
             "name": "Vitamin D3",
             "details": "Form: Vitashine™ Cholecalciferol, from lichen\nDose: 600 IU per serving",
             "benefit_1": "Supports Calcium absorption, bone strength",
@@ -244,7 +244,7 @@
         "ingredient_MMzExC": {
           "type": "ingredient",
           "settings": {
-            "image": "shopify://shop_images/Golden_Vitamin_E_Oil_with_Canola_Blossoms.png",
+            "image": "shopify://shop_images/Vitamin_E.png",
             "name": "Vitamin E",
             "details": "Form: D-Alpha Tocopherol from mixed tocopherols (Brassica Napus) \nDose: 10 mg per serving",
             "benefit_1": "Supports Cell membrane protection and skin health",
@@ -258,7 +258,7 @@
         "ingredient_wVBKtw": {
           "type": "ingredient",
           "settings": {
-            "image": "shopify://shop_images/Canola_Oil_with_Golden_Blossoms_and_Seeds.png",
+            "image": "shopify://shop_images/vitamin_k2.png",
             "name": "Vitamin K2",
             "details": "Form: MenaQ7® Menaquinone-7 (MK-7)\nDose: 55 mcg per serving",
             "benefit_1": "Supports bone mineralisation and cardiovascular health",
@@ -272,7 +272,7 @@
         "ingredient_ihLqEM": {
           "type": "ingredient",
           "settings": {
-            "image": "shopify://shop_images/Reddish_Powder_in_Glass_Dish.png",
+            "image": "shopify://shop_images/Iron.png",
             "name": "Iron",
             "details": "Form: Ferrochel® Ferrous Bisglycinate Chelate \nDose: 20.88 mg per serving",
             "benefit_1": "Supports haemoglobin production and oxygen transport",
@@ -286,7 +286,7 @@
         "ingredient_craNKf": {
           "type": "ingredient",
           "settings": {
-            "image": "shopify://shop_images/Folate_Powder_with_Fresh_Greens.png",
+            "image": "shopify://shop_images/folate.png",
             "name": "Folate",
             "details": "Form: Quatrefolic® (6S)-5-Methyltetrahydrofolate, Glucosamine Salt\nDose: 220 mcg per serving",
             "benefit_1": "Supports red blood cell formation",
@@ -300,7 +300,7 @@
         "ingredient_nPMqgr": {
           "type": "ingredient",
           "settings": {
-            "image": "shopify://shop_images/Magenta_Powder_in_Glass_Bowl.png",
+            "image": "shopify://shop_images/Vitamin_B12.png",
             "name": "Vitamin B12",
             "details": "Form: Methylcobalamin \nDose: 2.2 mcg per serving.",
             "benefit_1": "Supports energy metabolism & nerve function",
@@ -314,7 +314,7 @@
         "ingredient_kQgPBE": {
           "type": "ingredient",
           "settings": {
-            "image": "shopify://shop_images/Crystalline_Granules_with_Green_Leaves_1.png",
+            "image": "shopify://shop_images/Magnesium.png",
             "name": "Magnesium",
             "details": "Form: Magnesium Bisglycinate \nDose: 55 mg per serving",
             "benefit_1": "Supports sleep quality & muscle relaxation",
@@ -328,7 +328,7 @@
         "ingredient_hbkH6P": {
           "type": "ingredient",
           "settings": {
-            "image": "shopify://shop_images/Zinc_Powder_with_Fresh_Green_Leaves_1.png",
+            "image": "shopify://shop_images/zinc.png",
             "name": "Zinc",
             "details": "Form: Zinc Citrate \nDose: 7.128 mg per serving",
             "benefit_1": "Supports Immune function, skin barrier health",
@@ -342,7 +342,7 @@
         "ingredient_PP3zKn": {
           "type": "ingredient",
           "settings": {
-            "image": "shopify://shop_images/Mineral_Powder_Bowl_with_Green_Leaves_1.png",
+            "image": "shopify://shop_images/boron.png",
             "name": "Boron",
             "details": "Form: Boron Proteonate \nDose: 1 mg per serving",
             "benefit_1": "Supports bone metabolism and hormone balance",
