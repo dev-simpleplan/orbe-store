@@ -225,5 +225,26 @@
         "label": "Meta description"
       }
     ]
+  },
+  {
+    "name": "SEO – schema (Organization)",
+    "settings": [
+      {
+        "type": "paragraph",
+        "content": "Used for the Organization schema on the home page. Both are optional."
+      },
+      {
+        "type": "image_picker",
+        "id": "schema_logo",
+        "label": "Organization logo",
+        "info": "Square or wide logo, PNG. Leave empty to use the logo from Shopify brand settings."
+      },
+      {
+        "type": "textarea",
+        "id": "schema_social_links",
+        "label": "Social profile links",
+        "info": "One full URL per line (Instagram, Facebook, YouTube, LinkedIn...)."
+      }
+    ]
   }
 ]

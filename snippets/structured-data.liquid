@@ -1,0 +1,144 @@
+{%- comment -%}
+  Extra JSON-LD structured data. Rendered from snippets/meta-tags.liquid.
+  Product schema is NOT here (it stays in meta-tags.liquid via `product | structured_data`).
+  Adds: Organization + WebSite (home), BreadcrumbList (product / collection / article / page), BlogPosting (article).
+  FAQPage lives in sections/faq-page.liquid because the Q&A data is in that section's blocks.
+  Organization logo / social links come from Theme settings > "SEO – schema (Organization)".
+{%- endcomment -%}
+
+{%- assign sd_site = shop.url -%}
+{%- assign sd_type = request.page_type -%}
+
+{%- if sd_type == 'index' -%}
+  {%- assign sd_logo_url = '' -%}
+  {%- if settings.schema_logo != blank -%}
+    {%- assign sd_logo_url = settings.schema_logo | image_url: width: 600 -%}
+  {%- elsif shop.brand.logo != blank -%}
+    {%- assign sd_logo_url = shop.brand.logo | image_url: width: 600 -%}
+  {%- endif -%}
+  {%- if sd_logo_url != '' -%}
+    {%- unless sd_logo_url contains 'http' -%}
+      {%- assign sd_logo_url = 'https:' | append: sd_logo_url -%}
+    {%- endunless -%}
+  {%- endif -%}
+
+  {%- assign sd_lines = settings.schema_social_links | newline_to_br | split: '<br />' -%}
+  {%- assign sd_first = true -%}
+  {%- capture sd_same_as -%}
+    {%- for sd_line in sd_lines -%}
+      {%- assign sd_url = sd_line | strip -%}
+      {%- if sd_url contains 'http' -%}
+        {%- unless sd_first -%},{%- endunless -%}
+        {{- sd_url | json -}}
+        {%- assign sd_first = false -%}
+      {%- endif -%}
+    {%- endfor -%}
+  {%- endcapture -%}
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": {{ sd_site | append: '/#organization' | json }},
+          "name": {{ shop.name | json }},
+          {%- if sd_logo_url != '' %}
+          "logo": {{ sd_logo_url | json }},
+          {%- endif %}
+          {%- if sd_same_as != '' %}
+          "sameAs": [{{ sd_same_as }}],
+          {%- endif %}
+          "url": {{ sd_site | json }}
+        },
+        {
+          "@type": "WebSite",
+          "@id": {{ sd_site | append: '/#website' | json }},
+          "name": {{ shop.name | json }},
+          "url": {{ sd_site | json }},
+          "publisher": { "@id": {{ sd_site | append: '/#organization' | json }} }
+        }
+      ]
+    }
+  </script>
+{%- endif -%}
+
+{%- comment -%} Breadcrumbs {%- endcomment -%}
+{%- assign sd_crumb_2_name = '' -%}
+{%- assign sd_crumb_2_url = '' -%}
+{%- assign sd_crumb_3_name = '' -%}
+{%- assign sd_crumb_3_url = '' -%}
+
+{%- if sd_type == 'product' and product -%}
+  {%- assign sd_crumb_2_name = product.title -%}
+  {%- assign sd_crumb_2_url = product.url -%}
+{%- elsif sd_type == 'collection' and collection -%}
+  {%- assign sd_crumb_2_name = collection.title -%}
+  {%- assign sd_crumb_2_url = collection.url -%}
+{%- elsif sd_type == 'article' and article -%}
+  {%- assign sd_crumb_2_name = blog.title -%}
+  {%- assign sd_crumb_2_url = blog.url -%}
+  {%- assign sd_crumb_3_name = article.title -%}
+  {%- assign sd_crumb_3_url = article.url -%}
+{%- elsif sd_type == 'page' and page -%}
+  {%- assign sd_crumb_2_name = page.title -%}
+  {%- assign sd_crumb_2_url = page.url -%}
+{%- endif -%}
+
+{%- if sd_crumb_2_name != '' -%}
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": {{ sd_site | json }}
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": {{ sd_crumb_2_name | json }},
+          "item": {{ sd_site | append: sd_crumb_2_url | json }}
+        }
+        {%- if sd_crumb_3_name != '' -%}
+        ,{
+          "@type": "ListItem",
+          "position": 3,
+          "name": {{ sd_crumb_3_name | json }},
+          "item": {{ sd_site | append: sd_crumb_3_url | json }}
+        }
+        {%- endif -%}
+      ]
+    }
+  </script>
+{%- endif -%}
+
+{%- comment -%} Blog article {%- endcomment -%}
+{%- if sd_type == 'article' and article -%}
+  {%- assign sd_article_image = '' -%}
+  {%- if article.image -%}
+    {%- assign sd_article_image = article.image | image_url: width: 1200 -%}
+    {%- unless sd_article_image contains 'http' -%}
+      {%- assign sd_article_image = 'https:' | append: sd_article_image -%}
+    {%- endunless -%}
+  {%- endif -%}
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "mainEntityOfPage": { "@type": "WebPage", "@id": {{ sd_site | append: article.url | json }} },
+      "headline": {{ article.title | truncate: 110 | json }},
+      "description": {{ article.excerpt_or_content | strip_html | strip_newlines | truncate: 200 | json }},
+      {%- if sd_article_image != '' %}
+      "image": {{ sd_article_image | json }},
+      {%- endif %}
+      "datePublished": {{ article.published_at | date: '%Y-%m-%dT%H:%M:%S%z' | json }},
+      "dateModified": {{ article.updated_at | default: article.published_at | date: '%Y-%m-%dT%H:%M:%S%z' | json }},
+      "author": { "@type": "Organization", "name": {{ shop.name | json }}, "url": {{ sd_site | json }} },
+      "publisher": { "@type": "Organization", "name": {{ shop.name | json }}, "url": {{ sd_site | json }} }
+    }
+  </script>
+{%- endif -%}

@@ -78,6 +78,24 @@ assign category_blocks = section.blocks | where: 'type', 'category'
     </div>
 </section>
 
+{%- comment -%} FAQPage structured data (built from the faq_item blocks above) {%- endcomment -%}
+{%- assign faq_ld_first = true -%}
+{%- capture faq_ld_items -%}
+  {%- for block in section.blocks -%}
+    {%- if block.type == 'faq_item' and block.settings.question != blank and block.settings.answer != blank -%}
+      {%- unless faq_ld_first -%},{%- endunless -%}
+      {"@type": "Question", "name": {{ block.settings.question | strip_html | json }}, "acceptedAnswer": {"@type": "Answer", "text": {{ block.settings.answer | json }}}}
+      {%- assign faq_ld_first = false -%}
+    {%- endif -%}
+  {%- endfor -%}
+{%- endcapture -%}
+{%- if faq_ld_items != '' -%}
+<script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{{ faq_ld_items }}]}
+</script>
+{%- endif -%}
+
+
 <style>
     .faq-page {
         display: block;
