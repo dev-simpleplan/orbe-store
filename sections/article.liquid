@@ -12,6 +12,7 @@
       {% if section.settings.show_toc %}
         {% render 'article-toc',
           toc_heading: section.settings.toc_heading,
+          toc_blocks: section.blocks,
           show_cta: section.settings.show_cta,
           cta_eyebrow: section.settings.cta_eyebrow,
           cta_heading: section.settings.cta_heading,
@@ -94,14 +95,25 @@
 
     { "type": "header", "content": "TOC call to action" },
     { "type": "checkbox", "id": "show_cta", "label": "Show CTA box", "default": true },
-    { "type": "text", "id": "cta_eyebrow", "label": "Eyebrow", "default": "ORBÉ N°01" },
-    { "type": "text", "id": "cta_heading", "label": "Heading", "default": "Not sure where to start?" },
-    { "type": "textarea", "id": "cta_text", "label": "Text", "default": "Discover ORBÉ N°01, your daily foundation." },
-    { "type": "text", "id": "cta_button_label", "label": "Button text", "default": "Shop N°01" },
+    { "type": "text", "id": "cta_eyebrow", "label": "Eyebrow", "default": "Meet ORBÉ N°01" },
+    { "type": "text", "id": "cta_heading", "label": "Heading", "default": "Your daily foundation." },
+    { "type": "textarea", "id": "cta_text", "label": "Text", "default": "Essential nourishment, thoughtfully formulated for women." },
+    { "type": "text", "id": "cta_button_label", "label": "Button text", "default": "Discover N°01" },
     { "type": "url", "id": "cta_url", "label": "Link", "info": "Leave empty to link to /products/n01" },
-    { "type": "image_picker", "id": "cta_image", "label": "Image (optional)" },
-    { "type": "color", "id": "cta_background", "label": "Box background", "default": "#f7f7f7" },
+    { "type": "image_picker", "id": "cta_image", "label": "Image", "info": "Select an image for the CTA card. Recommended ratio 8:7. Leave empty to hide the image." },
+    { "type": "color", "id": "cta_background", "label": "Box background", "default": "#ffffff" },
     { "type": "color", "id": "cta_color", "label": "Text colour", "default": "#1a1a1a" }
+  ],
+  "blocks": [
+    {
+      "type": "toc_item",
+      "name": "TOC item",
+      "settings": [
+        { "type": "text", "id": "heading", "label": "Article heading to match", "info": "Paste the heading text from the article (the first few words are enough). Not case-sensitive." },
+        { "type": "text", "id": "label", "label": "TOC label", "info": "Short text shown in the table of contents. Leave empty to keep the original heading." },
+        { "type": "checkbox", "id": "hide", "label": "Hide this heading from the TOC", "default": false }
+      ]
+    }
   ]
 }
 {% endschema %}
