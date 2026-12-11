@@ -222,7 +222,7 @@
         "text": "At ORBÉ, every ingredient is chosen for a clear purpose: how it works, how it absorbs, and how it supports your body over time. No excess, no guesswork, just thoughtful, science-guided formulation.",
         "list_label": "List View",
         "map_label": "Map View",
-        "map_heading": "Every Ingredient Plays A Role.",
+        "map_heading": "Ingredients With Intention",
         "initial_count": 5,
         "load_count": 30,
         "more_card_heading": "Explore More Ingredients",
@@ -509,7 +509,7 @@
       "name": "Ingredients Intro",
       "settings": {
         "heading": "Every Ingredient Plays A Role.",
-        "text": "Beyond key nutrients, our capsules include essential supporting ingredients that ensure stability, absorption, and quality. Nothing is added without reason — each component supports performance and safety.",
+        "text": "Beyond key nutrients, our capsules include essential supporting ingredients that ensure stability, absorption, and quality. Nothing is added without reason; each component supports performance and safety.",
         "button_text": "Learn About Our Ingredients",
         "button_link": "",
         "image": "shopify://shop_images/Rectangle_3468651.jpg"
