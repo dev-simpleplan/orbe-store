@@ -7693,7 +7693,7 @@ body.template-404 .footer {
   }
 }
 
-header.ic-hero {
+header.ic-hero, header.ic-form-head {
   position: static;
   padding-top: 80px;
 }
@@ -7705,7 +7705,7 @@ header.ic-hero {
   padding-bottom: 0!important;
 }
 @media(max-width: 767px){
-  header.ic-hero {
+  header.ic-hero, header.ic-form-head {
     padding: 70px 16px 20px 16px!important;
   }
   .ic-layout {
