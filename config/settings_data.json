@@ -9,6 +9,24 @@
  */
 {
   "current": {
+    "seo_cart_title": "Your Orbé Shopping Cart | Review Items and Order Details",
+    "seo_cart_description": "See what's in your Orbé shopping cart, update item quantities or continue browsing the store. When you're ready, head to checkout to place your order online.",
+    "seo_collections_title": "Orbé Collections | Browse Our Women's Wellness Storefront",
+    "seo_collections_description": "Browse Orbé's collection directory to find the Home page collection. Follow the store links to see what's listed and explore Orbé's women's wellness range.",
+    "seo_collections_all_title": "Shop All Orbé Products | N°01 Daily Supplements for Women",
+    "seo_collections_all_description": "Browse the full Orbé product catalogue for N°01 Daily Foundation. Open a listing to see the pack size, capsule design, nutrition details and current pricing.",
+    "seo_search_title": "Search Orbé | Find Products, Ingredients & Journal Guides",
+    "seo_search_description": "Search the Orbé website for N°01, ingredients or women's wellness articles. Enter a product name, nutrient or topic to find relevant pages across the site.",
+    "seo_privacy_title": "Orbé Store Privacy Policy | Personal Data and Your Rights",
+    "seo_privacy_description": "Read how the Orbé online store collects, uses and shares personal information. Find details on your privacy choices, your rights and how to contact the team.",
+    "seo_refund_title": "Orbé Refund Policy | Return Eligibility and Refund Steps",
+    "seo_refund_description": "Read Orbé's refund policy for the return window, eligibility and proof of purchase. See how to start a return and what happens once your request is approved.",
+    "seo_terms_title": "Orbé Terms of Service | Online Store Access & Order Terms",
+    "seo_terms_description": "Review the terms that apply when you use the Orbé store or order. Read about account access, product listings, billing and your responsibilities as a buyer.",
+    "seo_contact_title": "Orbé Store Contact Information | Phone, Email & Address",
+    "seo_contact_description": "Find the business contact details for the Orbé store, including its phone number, email and the Ahmedabad address for Supplevate HealthTech Private Limited.",
+    "seo_subscription_title": "Orbé Cancellation Policy | Subscriptions & Order Changes",
+    "seo_subscription_description": "Read how Orbé handles changes and cancellations for subscriptions, pre-orders and try-before-you-buy purchases. See which rules apply to each type of order.",
     "sections": {
       "header": {
         "type": "header",
@@ -64,22 +82,6 @@
       },
       "1232542678405107163": {
         "type": "shopify://apps/instafeed/blocks/head-block/c447db20-095d-4a10-9725-b5977662c9d5",
-        "disabled": false,
-        "settings": {}
-      },
-      "6089946381803635929": {
-        "type": "shopify://apps/kwik-cod-checkout/blocks/app-embed/74f36c20-677c-4aa2-b179-1769aa61abaa",
-        "disabled": false,
-        "settings": {
-          "gkc_button_text": "Checkout Now",
-          "gkc_button_subtext": "",
-          "gkc_button_bg": "#000000",
-          "gkc_text_color": "#ffffff",
-          "gk_image": true
-        }
-      },
-      "1219337400145039034": {
-        "type": "shopify://apps/kwikpass/blocks/kp_login/603e209b-d585-47ff-8592-837a4faa325b",
         "disabled": false,
         "settings": {}
       }
