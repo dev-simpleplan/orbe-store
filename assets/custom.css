@@ -8455,3 +8455,13 @@ header.ic-post__head, header.ic-cat-head, header.ic-profile-head {
     height: 12px;
   }
 }
+
+/* Mobile menu icons must stay dark even when the header is transparent (e.g. science / home banner pages) */
+
+header .mobile-menu svg path {
+  stroke: #1a1a1a;
+}
+
+header .mobile-menu .close-menu svg polygon {
+  fill: #1a1a1a;
+}
