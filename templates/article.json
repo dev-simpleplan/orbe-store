@@ -22,7 +22,18 @@
       "settings": {
         "show_share": true,
         "share_label": "Share",
-        "instagram_url": ""
+        "instagram_url": "",
+        "show_toc": true,
+        "toc_heading": "Table of Contents",
+        "show_cta": true,
+        "cta_eyebrow": "Meet ORBÉ N°01",
+        "cta_heading": "Your daily foundation.",
+        "cta_text": "Essential nourishment, thoughtfully formulated for women.",
+        "cta_button_label": "Discover N°01",
+        "cta_url": "",
+        "cta_image": "shopify://shop_images/Rectangle_3468532_1_1.jpg",
+        "cta_background": "#ffffff",
+        "cta_color": "#1a1a1a"
       }
     },
     "spacer_fRjAGf": {
