@@ -16,7 +16,7 @@
       ],
       "name": "Spacer",
       "settings": {
-        "spacer_height": 50,
+        "spacer_height": 70,
         "custom_class": "mob-spacer"
       }
     },
