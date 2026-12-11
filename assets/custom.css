@@ -7700,7 +7700,7 @@ header.ic-hero, header.ic-form-head {
 header.ic-form-head {
   background: transparent;
 }
-header.ic-post__head, header.ic-cat-head {
+header.ic-post__head, header.ic-cat-head, header.ic-profile-head {
   position: static;
 }
 .ic-hero__cover {
