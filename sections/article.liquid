@@ -8,7 +8,22 @@
 
 <div class="article-body">
   <div class="container">
-    <div class="article-body__inner">
+    <div class="article-body__inner{% if section.settings.show_toc %} has-toc{% endif %}">
+      {% if section.settings.show_toc %}
+        {% render 'article-toc',
+          toc_heading: section.settings.toc_heading,
+          show_cta: section.settings.show_cta,
+          cta_eyebrow: section.settings.cta_eyebrow,
+          cta_heading: section.settings.cta_heading,
+          cta_text: section.settings.cta_text,
+          cta_url: section.settings.cta_url,
+          cta_image: section.settings.cta_image,
+          cta_button_label: section.settings.cta_button_label,
+          cta_bg: section.settings.cta_background,
+          cta_color: section.settings.cta_color
+        %}
+      {% endif %}
+
       <div class="article-body__content rte">
         {{ article.content }}
       </div>
@@ -71,7 +86,22 @@
   "settings": [
     { "type": "checkbox", "id": "show_share", "label": "Show share icons at the bottom", "default": true },
     { "type": "text", "id": "share_label", "label": "Share label", "default": "Share" },
-    { "type": "url", "id": "instagram_url", "label": "Instagram link" }
+    { "type": "url", "id": "instagram_url", "label": "Instagram link" },
+
+    { "type": "header", "content": "Table of contents" },
+    { "type": "checkbox", "id": "show_toc", "label": "Show table of contents", "default": true },
+    { "type": "text", "id": "toc_heading", "label": "TOC heading", "default": "Table of Contents" },
+
+    { "type": "header", "content": "TOC call to action" },
+    { "type": "checkbox", "id": "show_cta", "label": "Show CTA box", "default": true },
+    { "type": "text", "id": "cta_eyebrow", "label": "Eyebrow", "default": "ORBÉ N°01" },
+    { "type": "text", "id": "cta_heading", "label": "Heading", "default": "Not sure where to start?" },
+    { "type": "textarea", "id": "cta_text", "label": "Text", "default": "Discover ORBÉ N°01, your daily foundation." },
+    { "type": "text", "id": "cta_button_label", "label": "Button text", "default": "Shop N°01" },
+    { "type": "url", "id": "cta_url", "label": "Link", "info": "Leave empty to link to /products/n01" },
+    { "type": "image_picker", "id": "cta_image", "label": "Image (optional)" },
+    { "type": "color", "id": "cta_background", "label": "Box background", "default": "#f7f7f7" },
+    { "type": "color", "id": "cta_color", "label": "Text colour", "default": "#1a1a1a" }
   ]
 }
 {% endschema %}
