@@ -7700,6 +7700,9 @@ header.ic-hero, header.ic-form-head {
 header.ic-form-head {
   background: transparent;
 }
+header.ic-post__head {
+  position: static;
+}
 .ic-hero__cover {
   aspect-ratio: 3/1;
   margin-top: 0px;
