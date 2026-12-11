@@ -90,5 +90,140 @@
         "default": 4
       }
     ]
+  },
+  {
+    "name": "SEO – system pages",
+    "settings": [
+      {
+        "type": "paragraph",
+        "content": "Meta title and description for Shopify system pages that have no SEO fields in the admin. Leave a field empty to keep Shopify's default. Titles: up to ~60 characters. Descriptions: up to ~160 characters."
+      },
+      {
+        "type": "header",
+        "content": "Cart (/cart)"
+      },
+      {
+        "type": "text",
+        "id": "seo_cart_title",
+        "label": "Meta title"
+      },
+      {
+        "type": "textarea",
+        "id": "seo_cart_description",
+        "label": "Meta description"
+      },
+      {
+        "type": "header",
+        "content": "Collections list (/collections)"
+      },
+      {
+        "type": "text",
+        "id": "seo_collections_title",
+        "label": "Meta title"
+      },
+      {
+        "type": "textarea",
+        "id": "seo_collections_description",
+        "label": "Meta description"
+      },
+      {
+        "type": "header",
+        "content": "All products (/collections/all)"
+      },
+      {
+        "type": "text",
+        "id": "seo_collections_all_title",
+        "label": "Meta title"
+      },
+      {
+        "type": "textarea",
+        "id": "seo_collections_all_description",
+        "label": "Meta description"
+      },
+      {
+        "type": "header",
+        "content": "Search (/search)"
+      },
+      {
+        "type": "text",
+        "id": "seo_search_title",
+        "label": "Meta title"
+      },
+      {
+        "type": "textarea",
+        "id": "seo_search_description",
+        "label": "Meta description"
+      },
+      {
+        "type": "header",
+        "content": "Privacy policy (/policies/privacy-policy)"
+      },
+      {
+        "type": "text",
+        "id": "seo_privacy_title",
+        "label": "Meta title"
+      },
+      {
+        "type": "textarea",
+        "id": "seo_privacy_description",
+        "label": "Meta description"
+      },
+      {
+        "type": "header",
+        "content": "Refund policy (/policies/refund-policy)"
+      },
+      {
+        "type": "text",
+        "id": "seo_refund_title",
+        "label": "Meta title"
+      },
+      {
+        "type": "textarea",
+        "id": "seo_refund_description",
+        "label": "Meta description"
+      },
+      {
+        "type": "header",
+        "content": "Terms of service (/policies/terms-of-service)"
+      },
+      {
+        "type": "text",
+        "id": "seo_terms_title",
+        "label": "Meta title"
+      },
+      {
+        "type": "textarea",
+        "id": "seo_terms_description",
+        "label": "Meta description"
+      },
+      {
+        "type": "header",
+        "content": "Contact information (/policies/contact-information)"
+      },
+      {
+        "type": "text",
+        "id": "seo_contact_title",
+        "label": "Meta title"
+      },
+      {
+        "type": "textarea",
+        "id": "seo_contact_description",
+        "label": "Meta description"
+      },
+      {
+        "type": "header",
+        "content": "Subscription policy (/policies/subscription-policy)"
+      },
+      {
+        "type": "text",
+        "id": "seo_subscription_title",
+        "label": "Meta title"
+      },
+      {
+        "type": "textarea",
+        "id": "seo_subscription_description",
+        "label": "Meta description"
+      }
+    ]
   }
 ]
