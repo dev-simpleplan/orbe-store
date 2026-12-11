@@ -29,10 +29,11 @@
   }
 
   #{{ bf_id }} .bf-overlay {
-    background: linear-gradient(
+    background-color: rgba(0, 0, 0, {{ section.settings.dim | default: 25 | divided_by: 100.0 }});
+    background-image: linear-gradient(
       to top,
       rgba(0, 0, 0, {{ section.settings.overlay | divided_by: 100.0 }}) 0%,
-      rgba(0, 0, 0, 0) 55%
+      rgba(0, 0, 0, 0) 100%
     );
     pointer-events: none;
   }
@@ -175,6 +176,17 @@
       "unit": "%",
       "default": 50,
       "info": "Helps the text stay readable over bright images."
+    },
+    {
+      "type": "range",
+      "id": "dim",
+      "label": "Dark overlay on the whole image",
+      "min": 0,
+      "max": 70,
+      "step": 5,
+      "unit": "%",
+      "default": 25,
+      "info": "Evenly darkens the full banner so the header and text stay readable."
     },
     {
       "type": "range",
