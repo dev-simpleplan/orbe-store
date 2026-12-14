@@ -35,10 +35,10 @@
             "capsule": "outer",
             "source": "Algal oil 45%, from the microalgae Schizochytrium sp.",
             "supplier": "",
-            "location": "Satara, Maharashtra, India",
+            "location": "Sichuan, China",
             "show_on_map": true,
-            "map_x": 50,
-            "map_y": 50
+            "map_x": 78,
+            "map_y": 58
           }
         },
         "ingredient_nggREb": {
@@ -53,10 +53,10 @@
             "capsule": "outer",
             "source": "Vitashine™ cholecalciferol from lichen (whole plant)",
             "supplier": "",
-            "location": "Satara, Maharashtra, India",
+            "location": "Nottingham, United Kingdom",
             "show_on_map": true,
             "map_x": 50,
-            "map_y": 50
+            "map_y": 46
           }
         },
         "ingredient_iLzcHT": {
@@ -71,10 +71,10 @@
             "capsule": "outer",
             "source": "Alpha tocopherol from mixed tocopherols, from Brassica napus (rapeseed) seed",
             "supplier": "",
-            "location": "Satara, Maharashtra, India",
+            "location": "Buenos Aires, Argentina",
             "show_on_map": true,
-            "map_x": 50,
-            "map_y": 50
+            "map_x": 35,
+            "map_y": 85
           }
         },
         "ingredient_b7RBRV": {
@@ -89,10 +89,10 @@
             "capsule": "outer",
             "source": "MenaQ7® Menaquinone-7 (MK-7)",
             "supplier": "",
-            "location": "Satara, Maharashtra, India",
+            "location": "Pisticci, Italy",
             "show_on_map": true,
-            "map_x": 50,
-            "map_y": 50
+            "map_x": 54,
+            "map_y": 51
           }
         },
         "ingredient_AjPn87": {
@@ -107,10 +107,10 @@
             "capsule": "inner",
             "source": "Ferrochel® ferrous bisglycinate chelate",
             "supplier": "",
-            "location": "Satara, Maharashtra, India",
+            "location": "Utah, USA",
             "show_on_map": true,
-            "map_x": 50,
-            "map_y": 50
+            "map_x": 21,
+            "map_y": 51
           }
         },
         "ingredient_9MKerg": {
@@ -118,16 +118,16 @@
           "settings": {
             "image": "shopify://shop_images/folate.png",
             "name": "Folate",
-            "details": "Form: Quatrefolic® (6S)-5-Methyltetrahydrofolate, Glucosamine Salt\nDose: 220 mcg per serving",
+            "details": "Form: as Quatrefolic:registered: 6S-5-Methyltetrahydrofolate (Glucosamine Salt)\nDose: 220 mcg per serving",
             "benefit_1": "Supports red blood cell formation",
             "benefit_2": "Supports DNA synthesis, cell renewal",
             "benefit_3": "",
             "capsule": "inner",
-            "source": "Quatrefolic® (6S)-5-methyltetrahydrofolate, glucosamine salt",
+            "source": "Quatrefolic 6S-5-Methyltetrahydrofolate (Glucosamine Salt)",
             "supplier": "",
-            "location": "Satara, Maharashtra, India",
+            "location": "Europe (Italy, Switzerland)",
             "show_on_map": true,
-            "map_x": 50,
+            "map_x": 52,
             "map_y": 50
           }
         },
@@ -143,10 +143,10 @@
             "capsule": "inner",
             "source": "Methylcobalamin",
             "supplier": "",
-            "location": "Satara, Maharashtra, India",
+            "location": "China",
             "show_on_map": true,
-            "map_x": 50,
-            "map_y": 50
+            "map_x": 76,
+            "map_y": 54
           }
         },
         "ingredient_zmJ4CR": {
@@ -161,10 +161,10 @@
             "capsule": "inner",
             "source": "Magnesium bisglycinate",
             "supplier": "",
-            "location": "Satara, Maharashtra, India",
+            "location": "Tamil Nadu, India",
             "show_on_map": true,
-            "map_x": 50,
-            "map_y": 50
+            "map_x": 71,
+            "map_y": 65
           }
         },
         "ingredient_Yz6fEp": {
@@ -179,10 +179,10 @@
             "capsule": "inner",
             "source": "Zinc citrate",
             "supplier": "",
-            "location": "Satara, Maharashtra, India",
+            "location": "Utah, USA",
             "show_on_map": true,
-            "map_x": 50,
-            "map_y": 50
+            "map_x": 23,
+            "map_y": 51
           }
         },
         "ingredient_MMjc3C": {
@@ -197,10 +197,10 @@
             "capsule": "inner",
             "source": "Boron proteonate",
             "supplier": "",
-            "location": "Satara, Maharashtra, India",
+            "location": "Peru",
             "show_on_map": true,
-            "map_x": 50,
-            "map_y": 50
+            "map_x": 30,
+            "map_y": 75
           }
         }
       },
@@ -223,7 +223,8 @@
         "list_label": "List View",
         "map_label": "Map View",
         "map_heading": "Ingredients With Intention",
-        "initial_count": 5,
+        "map_image": "shopify://shop_images/ef77c1ec-b79a-4d7f-bf95-c7735267c2d7.png",
+        "initial_count": 6,
         "load_count": 30,
         "more_card_heading": "Explore More Ingredients",
         "more_card_button": "See More",
