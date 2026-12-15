@@ -18,20 +18,33 @@
         "text": "Practical clarity, everyday support, and a community that makes wellness easier to understand and sustain."
       }
     },
+    "spacer_qJwmBG": {
+      "type": "spacer",
+      "name": "Spacer",
+      "settings": {
+        "spacer_height": 100,
+        "custom_class": ""
+      }
+    },
     "guidance_toggle_01": {
       "type": "guidance-toggle",
       "blocks": {
         "state_a": {
           "type": "state",
           "settings": {
-            "toggle_label": "Simple"
+            "toggle_label": "Simple",
+            "image": "shopify://shop_images/Give_Immediate_Clarity.png",
+            "heading": "Reduce Decision Fatigue, Give Immediate Clarity.",
+            "points": "Keep your chai an hour away from meals.\nAsk for a ferritin test, not just haemoglobin.\nWrite down tomorrow’s top 3 tasks before you log off."
           }
         },
         "state_b": {
           "type": "state",
           "settings": {
             "toggle_label": "Science",
-            "points": "Taking Supplements Alongside Meals Can Support Better Absorption, As Digestive Activity Helps The Body Utilise Nutrients More Efficiently.\nAdequate Hydration Plays An Important Role In Nutrient Transport, Cellular Function, And Maintaining Overall Metabolic Balance.\nAdequate Hydration Plays An Important Role In Nutrient Transport, Cellular Function, And Maintaining Overall Metabolic Balance."
+            "image": "shopify://shop_images/Reduce_Decision_Fatigue.jpg",
+            "heading": "Reduce Decision Fatigue, Give Immediate Clarity.",
+            "points": "The tannins in tea bind to plant iron, reducing how much your body absorbs.\nFerritin shows your iron stores. Your iron stores can run low long before haemoglobin drops, so you can feel tired even when your basic blood test looks normal.\nWriting down unfinished tasks frees your mind from holding on to them, which makes it easier to switch off."
           }
         }
       },
@@ -43,11 +56,11 @@
         "heading": "Simple Everyday Wellness"
       }
     },
-    "spacer_gd01": {
+    "spacer_n6NLJj": {
       "type": "spacer",
       "name": "Spacer",
       "settings": {
-        "spacer_height": 100,
+        "spacer_height": 110,
         "custom_class": ""
       }
     },
@@ -57,19 +70,31 @@
         "video_0": {
           "type": "video",
           "settings": {
-            "title": "7-Day Energy Reset"
+            "title": "Know Your Body at 30",
+            "description": "Feeling more tired? Periods changed? Here’s what to look out for.",
+            "thumbnail": "shopify://shop_images/Screenshot_2026-12-15_at_4.24.41_PM.png",
+            "video_url": "",
+            "video": "shopify://files/videos/SaveClip.App_AQMXWDxlWWtBObt3xXeRwsXead148eyARHfX79x3xKWAh5UW3S8AfaBL2IJIIC3pV2qvKZPRvSXQywmnbS3hrmzp-2tOe1UQ7YRWKWc.mp4"
           }
         },
         "video_1": {
           "type": "video",
           "settings": {
-            "title": "Hormone Balance Basics"
+            "title": "Hormone Balance Basics",
+            "description": "Because informed choices are powerful ones and you deserve both clarity and calm.",
+            "thumbnail": "shopify://shop_images/Screenshot_2026-12-15_at_4.29.34_PM.png",
+            "video_url": "",
+            "video": "shopify://files/videos/SaveClip.App_AQO0yQ3sTVdbFJv4gCAGnnMVC0bRixC9X94n-N795UMIW6ZTfxhuAxB3hzEqDCkHbQu-A2P9qI6s-xdON1OfSfsUiRyIFeW094v8ciM.mp4"
           }
         },
         "video_2": {
           "type": "video",
           "settings": {
-            "title": "Daily Wellness Rituals"
+            "title": "Daily Wellness Rituals",
+            "description": "Because informed choices are powerful ones and you deserve both clarity and calm.",
+            "thumbnail": "shopify://shop_images/Screenshot_2026-12-15_at_4.29.22_PM.png",
+            "video_url": "",
+            "video": "shopify://files/videos/SaveClip.App_AQO3PqlTul_nWlOeIuMQ3XD1CE3GuYeROOebrxpJI254NTNJ7LIFdGONrmDzizi7vR-100mnMafIFhIFBDlOOVyWLmE3zOrH20zCDrY.mp4"
           }
         }
       },
@@ -82,31 +107,51 @@
         "heading": "Small Steps, Real Progress"
       }
     },
+    "spacer_YY3pdT": {
+      "type": "spacer",
+      "name": "Spacer",
+      "settings": {
+        "spacer_height": 100,
+        "custom_class": ""
+      }
+    },
     "guidance_faq_01": {
       "type": "guidance-faq",
       "blocks": {
         "faq_0": {
           "type": "faq",
           "settings": {
-            "question": "When Should I Take My Supplements?"
+            "image": "shopify://shop_images/Question_1.jpg",
+            "question": "When Should I Take My Supplements?",
+            "answer": "With breakfast or your main meal. Food helps your body absorb nutrients like D3 and K2, and it’s gentler on your stomach.",
+            "link": ""
           }
         },
         "faq_1": {
           "type": "faq",
           "settings": {
-            "question": "Do I Need Them Daily?"
+            "image": "shopify://shop_images/Question_2.jpg",
+            "question": "Do I Need Them Daily?",
+            "answer": "Yes. Your body uses these nutrients every day, so taking them daily keeps your levels steady instead of up and down.",
+            "link": ""
           }
         },
         "faq_2": {
           "type": "faq",
           "settings": {
-            "question": "How Long Before Results Show?"
+            "image": "shopify://shop_images/question_3.jpg",
+            "question": "How Long Before Results Show?",
+            "answer": "Weeks, not days. Most women notice steadier energy around week 4 to 6. Taking it every day matters more than how fast it works.",
+            "link": ""
           }
         },
         "faq_3": {
           "type": "faq",
           "settings": {
-            "question": "What Supports Energy Naturally?"
+            "image": "shopify://shop_images/question_4.jpg",
+            "question": "What Supports Energy Naturally?",
+            "answer": "Good sleep, morning daylight, regular meals, and enough iron, B12 and magnesium. Small habits add up.",
+            "link": ""
           }
         }
       },
@@ -123,16 +168,29 @@
     "guidance_cta_01": {
       "type": "community-banner",
       "settings": {
+        "overlay": 35,
         "heading": "Join The Wellness Circle",
-        "text": "Connect with a supportive community, receive practical guidance, and stay consistent with your wellness goals \u2014 together.",
-        "button_text": "Join Our Community"
+        "text": "Connect with a supportive community, receive practical guidance, and stay consistent with your wellness goals — together.",
+        "button_text": "Join Our Community",
+        "button_link": ""
+      }
+    },
+    "spacer_gd01": {
+      "type": "spacer",
+      "name": "Spacer",
+      "settings": {
+        "spacer_height": 100,
+        "custom_class": ""
       }
     }
   },
   "order": [
     "method_banner_8yBBNf",
+    "spacer_qJwmBG",
     "guidance_toggle_01",
+    "spacer_n6NLJj",
     "guidance_videos_01",
+    "spacer_YY3pdT",
     "guidance_faq_01",
     "guidance_cta_01",
     "spacer_gd01"
