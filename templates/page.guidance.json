@@ -75,31 +75,31 @@
     "guidance_videos_01": {
       "type": "guidance-videos",
       "blocks": {
-        "video_0": {
+        "video_1": {
           "type": "video",
           "settings": {
             "title": "Know Your Body at 30",
             "description": "Feeling more tired? Periods changed? Here’s what to look out for.",
-            "thumbnail": "shopify://shop_images/Screenshot_2026-12-15_at_4.24.41_PM.png",
-            "video_url": "",
-            "video": "shopify://files/videos/SaveClip.App_AQMXWDxlWWtBObt3xXeRwsXead148eyARHfX79x3xKWAh5UW3S8AfaBL2IJIIC3pV2qvKZPRvSXQywmnbS3hrmzp-2tOe1UQ7YRWKWc.mp4"
-          }
-        },
-        "video_1": {
-          "type": "video",
-          "settings": {
-            "title": "Hormone Balance Basics",
-            "description": "Because informed choices are powerful ones and you deserve both clarity and calm.",
             "thumbnail": "shopify://shop_images/Screenshot_2026-12-15_at_4.29.34_PM.png",
             "video_url": "",
             "video": "shopify://files/videos/SaveClip.App_AQO0yQ3sTVdbFJv4gCAGnnMVC0bRixC9X94n-N795UMIW6ZTfxhuAxB3hzEqDCkHbQu-A2P9qI6s-xdON1OfSfsUiRyIFeW094v8ciM.mp4"
           }
         },
+        "video_0": {
+          "type": "video",
+          "settings": {
+            "title": "Take One Slow Breath",
+            "description": "Breathe in deep, pause, then breathe out. Your body knows what to do.",
+            "thumbnail": "shopify://shop_images/Screenshot_2026-12-15_at_4.24.41_PM.png",
+            "video_url": "",
+            "video": "shopify://files/videos/SaveClip.App_AQMXWDxlWWtBObt3xXeRwsXead148eyARHfX79x3xKWAh5UW3S8AfaBL2IJIIC3pV2qvKZPRvSXQywmnbS3hrmzp-2tOe1UQ7YRWKWc.mp4"
+          }
+        },
         "video_2": {
           "type": "video",
           "settings": {
-            "title": "Daily Wellness Rituals",
-            "description": "Because informed choices are powerful ones and you deserve both clarity and calm.",
+            "title": "Feed Your Body Daily",
+            "description": "Don’t wait for a deficiency. Start with one simple habit each morning.",
             "thumbnail": "shopify://shop_images/Screenshot_2026-12-15_at_4.29.22_PM.png",
             "video_url": "",
             "video": "shopify://files/videos/SaveClip.App_AQO3PqlTul_nWlOeIuMQ3XD1CE3GuYeROOebrxpJI254NTNJ7LIFdGONrmDzizi7vR-100mnMafIFhIFBDlOOVyWLmE3zOrH20zCDrY.mp4"
@@ -107,8 +107,8 @@
         }
       },
       "block_order": [
-        "video_0",
         "video_1",
+        "video_0",
         "video_2"
       ],
       "settings": {
