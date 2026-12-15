@@ -1,0 +1,145 @@
+<section class="guidance-videos" id="guidance-videos-{{ section.id }}" data-guidance-videos>
+  <div class="container">
+    {%- if section.settings.heading != blank -%}
+      <h2 class="guidance-videos__title">{{ section.settings.heading | escape }}</h2>
+    {%- endif -%}
+
+    <div class="guidance-videos__grid">
+      <div class="guidance-videos__list">
+        {%- for block in section.blocks -%}
+          <button
+            type="button"
+            class="guidance-videos__item{% if forloop.first %} is-active{% endif %}"
+            data-gv-item="{{ forloop.index0 }}"
+            aria-pressed="{% if forloop.first %}true{% else %}false{% endif %}"
+            {{ block.shopify_attributes }}
+          >
+            <span class="guidance-videos__thumb">
+              {%- if block.settings.thumbnail != blank -%}
+                {{ block.settings.thumbnail | image_url: width: 400 | image_tag: loading: 'lazy', widths: '200, 300, 400', sizes: '200px', alt: block.settings.title }}
+              {%- endif -%}
+              <span class="guidance-videos__mini-play" aria-hidden="true"></span>
+            </span>
+            <span class="guidance-videos__info">
+              <span class="guidance-videos__item-title">{{ block.settings.title | escape }}</span>
+              {%- if block.settings.description != blank -%}
+                <span class="guidance-videos__item-desc">{{ block.settings.description | escape }}</span>
+              {%- endif -%}
+            </span>
+          </button>
+        {%- endfor -%}
+      </div>
+
+      <div class="guidance-videos__stages">
+        {%- for block in section.blocks -%}
+          {%- assign gv_poster = block.settings.poster | default: block.settings.thumbnail -%}
+          <div class="guidance-videos__stage" data-gv-stage="{{ forloop.index0 }}" {% unless forloop.first %}hidden{% endunless %}>
+            <div class="guidance-videos__poster" data-gv-poster>
+              {%- if gv_poster != blank -%}
+                {{ gv_poster | image_url: width: 1200 | image_tag: loading: 'lazy', widths: '600, 900, 1200', sizes: '(min-width: 768px) 45vw, 100vw', alt: block.settings.title }}
+              {%- else -%}
+                {{ 'image' | placeholder_svg_tag: 'guidance-videos__placeholder' }}
+              {%- endif -%}
+              <button type="button" class="guidance-videos__play" data-gv-play aria-label="Play {{ block.settings.title | escape }}"></button>
+            </div>
+            <template data-gv-media>
+              {%- if block.settings.video != blank -%}
+                <video controls autoplay playsinline>
+                  {%- for source in block.settings.video.sources -%}
+                    <source src="{{ source.url }}" type="{{ source.mime_type }}">
+                  {%- endfor -%}
+                </video>
+              {%- elsif block.settings.video_url != blank -%}
+                {%- if block.settings.video_url.type == 'youtube' -%}
+                  <iframe src="https://www.youtube.com/embed/{{ block.settings.video_url.id }}?autoplay=1&rel=0" allow="autoplay; encrypted-media; fullscreen" allowfullscreen title="{{ block.settings.title | escape }}"></iframe>
+                {%- elsif block.settings.video_url.type == 'vimeo' -%}
+                  <iframe src="https://player.vimeo.com/video/{{ block.settings.video_url.id }}?autoplay=1" allow="autoplay; fullscreen" allowfullscreen title="{{ block.settings.title | escape }}"></iframe>
+                {%- endif -%}
+              {%- endif -%}
+            </template>
+          </div>
+        {%- endfor -%}
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  (function () {
+    var root = document.getElementById('guidance-videos-{{ section.id }}');
+    if (!root || root.dataset.gvInit) return;
+    root.dataset.gvInit = '1';
+    var items = root.querySelectorAll('[data-gv-item]');
+    var stages = root.querySelectorAll('[data-gv-stage]');
+
+    function reset(stage) {
+      var old = stage.querySelector('.guidance-videos__player');
+      if (old) old.remove();
+      var poster = stage.querySelector('[data-gv-poster]');
+      if (poster) poster.hidden = false;
+    }
+
+    items.forEach(function (item) {
+      item.addEventListener('click', function () {
+        var idx = item.getAttribute('data-gv-item');
+        items.forEach(function (i) {
+          var on = i === item;
+          i.classList.toggle('is-active', on);
+          i.setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+        stages.forEach(function (s) {
+          var on = s.getAttribute('data-gv-stage') === idx;
+          s.hidden = !on;
+          reset(s);
+        });
+      });
+    });
+
+    stages.forEach(function (stage) {
+      var btn = stage.querySelector('[data-gv-play]');
+      var tpl = stage.querySelector('[data-gv-media]');
+      if (!btn) return;
+      btn.addEventListener('click', function () {
+        if (!tpl || !tpl.content.firstElementChild) return;
+        var wrap = document.createElement('div');
+        wrap.className = 'guidance-videos__player';
+        wrap.appendChild(tpl.content.cloneNode(true));
+        stage.querySelector('[data-gv-poster]').hidden = true;
+        stage.appendChild(wrap);
+      });
+    });
+  })();
+</script>
+
+{% schema %}
+{
+  "name": "Guidance Videos",
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Small Steps, Real Progress" }
+  ],
+  "blocks": [
+    {
+      "type": "video",
+      "name": "Video",
+      "settings": [
+        { "type": "text", "id": "title", "label": "Title", "default": "7-Day Energy Reset" },
+        { "type": "textarea", "id": "description", "label": "Description", "default": "Because informed choices are powerful ones and you deserve both clarity and calm." },
+        { "type": "image_picker", "id": "thumbnail", "label": "Thumbnail (left list)" },
+        { "type": "image_picker", "id": "poster", "label": "Large image (right side)", "info": "Optional. Falls back to the thumbnail." },
+        { "type": "video_url", "id": "video_url", "label": "YouTube / Vimeo link", "accept": ["youtube", "vimeo"] },
+        { "type": "video", "id": "video", "label": "Or upload video", "info": "If set, this is used instead of the link." }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Guidance Videos",
+      "blocks": [
+        { "type": "video", "settings": { "title": "7-Day Energy Reset" } },
+        { "type": "video", "settings": { "title": "Hormone Balance Basics" } },
+        { "type": "video", "settings": { "title": "Daily Wellness Rituals" } }
+      ]
+    }
+  ]
+}
+{% endschema %}

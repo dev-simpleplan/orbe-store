@@ -1,0 +1,65 @@
+<section class="guidance-faq">
+  <div class="container">
+    <div class="guidance-faq__wrap">
+      {%- if section.settings.heading != blank -%}
+        <h2 class="guidance-faq__title">{{ section.settings.heading | escape }}</h2>
+      {%- endif -%}
+
+      <div class="guidance-faq__grid">
+        {%- for block in section.blocks -%}
+          {%- liquid
+            assign faq_tag = 'div'
+            if block.settings.link != blank
+              assign faq_tag = 'a'
+            endif
+          -%}
+          <{{ faq_tag }} class="guidance-faq__card"{% if block.settings.link != blank %} href="{{ block.settings.link }}"{% endif %} {{ block.shopify_attributes }}>
+            <div class="guidance-faq__media">
+              {%- if block.settings.image != blank -%}
+                {{ block.settings.image | image_url: width: 800 | image_tag: loading: 'lazy', widths: '300, 450, 600, 800', sizes: '(min-width: 1024px) 22vw, 80vw', alt: block.settings.question }}
+              {%- else -%}
+                {{ 'image' | placeholder_svg_tag: 'guidance-faq__placeholder' }}
+              {%- endif -%}
+            </div>
+            <h3 class="guidance-faq__question">{{ block.settings.question | escape }}</h3>
+            {%- if block.settings.answer != blank -%}
+              <p class="guidance-faq__answer">{{ block.settings.answer | escape }}</p>
+            {%- endif -%}
+          </{{ faq_tag }}>
+        {%- endfor -%}
+      </div>
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Guidance FAQ",
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Answers, When You Need Them" }
+  ],
+  "blocks": [
+    {
+      "type": "faq",
+      "name": "FAQ card",
+      "settings": [
+        { "type": "image_picker", "id": "image", "label": "Image" },
+        { "type": "text", "id": "question", "label": "Question", "default": "When Should I Take My Supplements?" },
+        { "type": "textarea", "id": "answer", "label": "Short answer", "default": "Because informed choices are powerful ones and you deserve both clarity and calm." },
+        { "type": "url", "id": "link", "label": "Link (optional)" }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Guidance FAQ",
+      "blocks": [
+        { "type": "faq", "settings": { "question": "When Should I Take My Supplements?" } },
+        { "type": "faq", "settings": { "question": "Do I Need Them Daily?" } },
+        { "type": "faq", "settings": { "question": "How Long Before Results Show?" } },
+        { "type": "faq", "settings": { "question": "What Supports Energy Naturally?" } }
+      ]
+    }
+  ]
+}
+{% endschema %}

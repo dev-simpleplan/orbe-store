@@ -18,6 +18,31 @@
         "text": "Practical clarity, everyday support, and a community that makes wellness easier to understand and sustain."
       }
     },
+    "guidance_toggle_01": {
+      "type": "guidance-toggle",
+      "blocks": {
+        "state_a": {
+          "type": "state",
+          "settings": {
+            "toggle_label": "Simple"
+          }
+        },
+        "state_b": {
+          "type": "state",
+          "settings": {
+            "toggle_label": "Science",
+            "points": "Taking Supplements Alongside Meals Can Support Better Absorption, As Digestive Activity Helps The Body Utilise Nutrients More Efficiently.\nAdequate Hydration Plays An Important Role In Nutrient Transport, Cellular Function, And Maintaining Overall Metabolic Balance.\nAdequate Hydration Plays An Important Role In Nutrient Transport, Cellular Function, And Maintaining Overall Metabolic Balance."
+          }
+        }
+      },
+      "block_order": [
+        "state_a",
+        "state_b"
+      ],
+      "settings": {
+        "heading": "Simple Everyday Wellness"
+      }
+    },
     "spacer_gd01": {
       "type": "spacer",
       "name": "Spacer",
@@ -25,10 +50,91 @@
         "spacer_height": 100,
         "custom_class": ""
       }
+    },
+    "guidance_videos_01": {
+      "type": "guidance-videos",
+      "blocks": {
+        "video_0": {
+          "type": "video",
+          "settings": {
+            "title": "7-Day Energy Reset"
+          }
+        },
+        "video_1": {
+          "type": "video",
+          "settings": {
+            "title": "Hormone Balance Basics"
+          }
+        },
+        "video_2": {
+          "type": "video",
+          "settings": {
+            "title": "Daily Wellness Rituals"
+          }
+        }
+      },
+      "block_order": [
+        "video_0",
+        "video_1",
+        "video_2"
+      ],
+      "settings": {
+        "heading": "Small Steps, Real Progress"
+      }
+    },
+    "guidance_faq_01": {
+      "type": "guidance-faq",
+      "blocks": {
+        "faq_0": {
+          "type": "faq",
+          "settings": {
+            "question": "When Should I Take My Supplements?"
+          }
+        },
+        "faq_1": {
+          "type": "faq",
+          "settings": {
+            "question": "Do I Need Them Daily?"
+          }
+        },
+        "faq_2": {
+          "type": "faq",
+          "settings": {
+            "question": "How Long Before Results Show?"
+          }
+        },
+        "faq_3": {
+          "type": "faq",
+          "settings": {
+            "question": "What Supports Energy Naturally?"
+          }
+        }
+      },
+      "block_order": [
+        "faq_0",
+        "faq_1",
+        "faq_2",
+        "faq_3"
+      ],
+      "settings": {
+        "heading": "Answers, When You Need Them"
+      }
+    },
+    "guidance_cta_01": {
+      "type": "community-banner",
+      "settings": {
+        "heading": "Join The Wellness Circle",
+        "text": "Connect with a supportive community, receive practical guidance, and stay consistent with your wellness goals \u2014 together.",
+        "button_text": "Join Our Community"
+      }
     }
   },
   "order": [
     "method_banner_8yBBNf",
+    "guidance_toggle_01",
+    "guidance_videos_01",
+    "guidance_faq_01",
+    "guidance_cta_01",
     "spacer_gd01"
   ]
 }
