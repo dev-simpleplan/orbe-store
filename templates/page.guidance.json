@@ -9,6 +9,14 @@
  */
 {
   "sections": {
+    "spacer_FGhQGX": {
+      "type": "spacer",
+      "name": "Spacer",
+      "settings": {
+        "spacer_height": 50,
+        "custom_class": ""
+      }
+    },
     "method_banner_8yBBNf": {
       "type": "method-banner",
       "name": "Method Banner",
@@ -183,17 +191,10 @@
         "button_text": "Join Our Community",
         "button_link": "shopify://pages/community"
       }
-    },
-    "spacer_gd01": {
-      "type": "spacer",
-      "name": "Spacer",
-      "settings": {
-        "spacer_height": 100,
-        "custom_class": ""
-      }
     }
   },
   "order": [
+    "spacer_FGhQGX",
     "method_banner_8yBBNf",
     "spacer_qJwmBG",
     "guidance_toggle_01",
@@ -202,7 +203,6 @@
     "spacer_YY3pdT",
     "guidance_faq_01",
     "spacer_F6Cy88",
-    "guidance_cta_01",
-    "spacer_gd01"
+    "guidance_cta_01"
   ]
 }
