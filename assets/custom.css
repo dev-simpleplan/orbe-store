@@ -8512,7 +8512,7 @@ header .mobile-menu .close-menu svg polygon {
   letter-spacing: 0.2em;
   text-transform: uppercase;
   color: #fff;
-  transition: all .3s ease;
+  transition: opacity .2s ease;
 }
 
 .guidance-toggle__knob {
@@ -8523,7 +8523,7 @@ header .mobile-menu .close-menu svg polygon {
   height: 24px;
   border-radius: 50%;
   background: #fff;
-  transition: transform .3s ease;
+  transition: transform .5s cubic-bezier(.65, 0, .35, 1);
 }
 
 .guidance-toggle__switch:not(.is-on) .guidance-toggle__knob {
@@ -8544,10 +8544,26 @@ header .mobile-menu .close-menu svg polygon {
   grid-template-columns: 1fr 1.1fr;
   gap: 40px;
   align-items: start;
+  align-content: start;
 }
 
-.guidance-toggle__panel[hidden] {
-  display: none;
+.guidance-toggle__panels:not(.is-editor) {
+  display: grid;
+}
+
+.guidance-toggle__panels:not(.is-editor) .guidance-toggle__panel {
+  grid-area: 1 / 1;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity .6s ease, visibility 0s linear .6s;
+}
+
+.guidance-toggle__panels:not(.is-editor) .guidance-toggle__panel.is-active {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transition: opacity .6s ease .1s, visibility 0s;
 }
 
 .guidance-toggle__card {
@@ -8798,6 +8814,8 @@ header .mobile-menu .close-menu svg polygon {
   border-width: 8px 0 8px 13px;
 }
 
+.guidance-videos__caption { display: none; }
+
 @media (max-width: 767px) {
   .guidance-videos__title {
     font-size: 26px;
@@ -8806,21 +8824,62 @@ header .mobile-menu .close-menu svg polygon {
 
   .guidance-videos__grid {
     grid-template-columns: 1fr;
-    gap: 24px;
+  }
+
+  .guidance-videos__list {
+    display: none;
   }
 
   .guidance-videos__stages {
-    order: -1;
+    display: flex;
+    gap: 12px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    margin-right: -20px;
+    padding-right: 20px;
+    scrollbar-width: none;
+    margin-top: 0;
   }
 
-  .guidance-videos__item:first-child {
-    padding-top: 20px;
+  .guidance-videos__stages::-webkit-scrollbar {
+    display: none;
   }
 
-  .guidance-videos__item-title {
-    font-size: 20px;
+  .guidance-videos__stage,
+  .guidance-videos__stage[hidden] {
+    display: block;
+    flex: 0 0 85%;
+    scroll-snap-align: start;
+  }
+
+  .guidance-videos__stage:last-child {
+    margin-right: 0;
+  }
+
+  .guidance-videos__caption {
+    display: block;
+    padding-top: 16px;
+  }
+
+  .guidance-videos__caption-title {
+    margin: 0 0 8px;
+    font-family: var(--tobias);
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 1.2;
+    color: #000;
+  }
+
+  .guidance-videos__caption-desc {
+    margin: 0;
+    font-family: var(--aspekta);
+    font-size: 13px;
+    line-height: 1.4;
+    color: #333;
   }
 }
+
 
 /* ===== Guidance FAQ ===== */
 .guidance-faq__wrap {

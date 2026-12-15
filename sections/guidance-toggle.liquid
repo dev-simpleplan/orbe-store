@@ -26,12 +26,11 @@
       {%- endif -%}
     </div>
 
-    <div class="guidance-toggle__panels">
+    <div class="guidance-toggle__panels{% if request.design_mode %} is-editor{% endif %}">
       {%- for block in gt_blocks limit: 2 -%}
         <div
-          class="guidance-toggle__panel"
+          class="guidance-toggle__panel{% if forloop.first %} is-active{% endif %}"
           data-gt-panel
-          {% if forloop.index > 1 and request.design_mode == false %}hidden{% endif %}
           {{ block.shopify_attributes }}
         >
           <div class="guidance-toggle__card">
@@ -74,9 +73,15 @@
     function set(on) {
       sw.setAttribute('aria-checked', on ? 'true' : 'false');
       sw.classList.toggle('is-on', on);
-      if (label) label.textContent = on ? label.dataset.labelB : label.dataset.labelA;
+      if (label) {
+        label.style.opacity = '0';
+        setTimeout(function () {
+          label.textContent = on ? label.dataset.labelB : label.dataset.labelA;
+          label.style.opacity = '1';
+        }, 200);
+      }
       root.querySelectorAll('[data-gt-panel]').forEach(function (p, i) {
-        p.hidden = on ? i !== 1 : i !== 0;
+        p.classList.toggle('is-active', on ? i === 1 : i === 0);
       });
     }
     sw.addEventListener('click', function () {

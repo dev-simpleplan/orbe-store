@@ -42,6 +42,12 @@
               {%- endif -%}
               <button type="button" class="guidance-videos__play" data-gv-play aria-label="Play {{ block.settings.title | escape }}"></button>
             </div>
+            <div class="guidance-videos__caption">
+              <h3 class="guidance-videos__caption-title">{{ block.settings.title | escape }}</h3>
+              {%- if block.settings.description != blank -%}
+                <p class="guidance-videos__caption-desc">{{ block.settings.description | escape }}</p>
+              {%- endif -%}
+            </div>
             <template data-gv-media>
               {%- if block.settings.video != blank -%}
                 <video controls autoplay playsinline>
@@ -79,6 +85,20 @@
       if (poster) poster.hidden = false;
     }
 
+    var stageWrap = root.querySelector('.guidance-videos__stages');
+    var scrollTimer;
+    if (stageWrap) {
+      stageWrap.addEventListener('scroll', function () {
+        if (window.innerWidth > 767) return;
+        clearTimeout(scrollTimer);
+        scrollTimer = setTimeout(function () {
+          var w = stageWrap.clientWidth || 1;
+          var idx = Math.round(stageWrap.scrollLeft / w);
+          stages.forEach(function (s, i) { if (i !== idx) reset(s); });
+        }, 120);
+      });
+    }
+
     items.forEach(function (item) {
       item.addEventListener('click', function () {
         var idx = item.getAttribute('data-gv-item');
@@ -104,8 +124,9 @@
         var wrap = document.createElement('div');
         wrap.className = 'guidance-videos__player';
         wrap.appendChild(tpl.content.cloneNode(true));
-        stage.querySelector('[data-gv-poster]').hidden = true;
-        stage.appendChild(wrap);
+        var poster = stage.querySelector('[data-gv-poster]');
+        poster.hidden = true;
+        stage.insertBefore(wrap, poster.nextSibling);
       });
     });
   })();
