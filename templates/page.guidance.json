@@ -1,5 +1,23 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
+    "method_banner_8yBBNf": {
+      "type": "method-banner",
+      "name": "Method Banner",
+      "settings": {
+        "bg_image": "shopify://shop_images/Frame_2072749625_1.jpg",
+        "heading": "Wellness, With Guidance",
+        "text": "Practical clarity, everyday support, and a community that makes wellness easier to understand and sustain."
+      }
+    },
     "spacer_gd01": {
       "type": "spacer",
       "name": "Spacer",
@@ -10,6 +28,7 @@
     }
   },
   "order": [
+    "method_banner_8yBBNf",
     "spacer_gd01"
   ]
 }
