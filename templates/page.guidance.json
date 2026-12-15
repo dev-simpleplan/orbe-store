@@ -1,0 +1,15 @@
+{
+  "sections": {
+    "spacer_gd01": {
+      "type": "spacer",
+      "name": "Spacer",
+      "settings": {
+        "spacer_height": 100,
+        "custom_class": ""
+      }
+    }
+  },
+  "order": [
+    "spacer_gd01"
+  ]
+}
