@@ -165,14 +165,23 @@
         "heading": "Answers, When You Need Them"
       }
     },
+    "spacer_F6Cy88": {
+      "type": "spacer",
+      "name": "Spacer",
+      "settings": {
+        "spacer_height": 100,
+        "custom_class": ""
+      }
+    },
     "guidance_cta_01": {
       "type": "community-banner",
       "settings": {
-        "overlay": 35,
+        "image": "shopify://shop_images/Rectangle_3468636.jpg",
+        "overlay": 0,
         "heading": "Join The Wellness Circle",
         "text": "Connect with a supportive community, receive practical guidance, and stay consistent with your wellness goals — together.",
         "button_text": "Join Our Community",
-        "button_link": ""
+        "button_link": "shopify://pages/community"
       }
     },
     "spacer_gd01": {
@@ -192,6 +201,7 @@
     "guidance_videos_01",
     "spacer_YY3pdT",
     "guidance_faq_01",
+    "spacer_F6Cy88",
     "guidance_cta_01",
     "spacer_gd01"
   ]
